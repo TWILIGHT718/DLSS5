@@ -1,0 +1,103 @@
+{
+  "file": "elden-dancing-lion.jpg",
+  "size": "crop",
+  "x": 1280,
+  "y": 696,
+  "width": 1280,
+  "height": 768,
+  "tiles": 2,
+  "elapsed": 2.893,
+  "at": "2026-12-18T17:23:09.516Z",
+  "postMs": 600.9651999999987,
+  "alpha": 0.9120179922559297,
+  "inputSHA": "b9471f67fd593b0804878dd19984af30e07eb23268632a6a0ae01feba6df89c1",
+  "metrics": {
+    "Baseline": {
+      "ssim": 0.9842745980785684,
+      "deltaE76": 2.752626027237802,
+      "edgeError": 4.101041115638035,
+      "flatExcessPct": 0.0021713842574641335,
+      "rms": 5.815849886643512,
+      "retainedPct": 100,
+      "sha256": "e256c4a82a0d02ea4d422136038d1fab62dcdafd4d5c7a603bd5f2b89ca1ed5b"
+    },
+    "A": {
+      "ssim": 0.9882961597397785,
+      "deltaE76": 2.501884526083605,
+      "edgeError": 3.339883722570306,
+      "flatExcessPct": 0,
+      "rms": 5.396302427425454,
+      "retainedPct": 92.78613672299939,
+      "sha256": "714a5693211638413a39dfa75779e37a45c3b790d89ffd26f59f85e0b0fa577c"
+    },
+    "B": {
+      "ssim": 0.9846378566662134,
+      "deltaE76": 2.703473841598642,
+      "edgeError": 3.820456811673662,
+      "flatExcessPct": 0.0021713842574641335,
+      "rms": 5.6938333389170115,
+      "retainedPct": 97.90199970589475,
+      "sha256": "501cf77f67fd1e4e6ff548820fe163289520c8126e80a2a6a66f0246def32874"
+    },
+    "AB": {
+      "ssim": 0.9885097444422646,
+      "deltaE76": 2.466545166950877,
+      "edgeError": 3.0933746404689084,
+      "flatExcessPct": 0,
+      "rms": 5.320906020593797,
+      "retainedPct": 91.48974138437812,
+      "sha256": "b6de280452761dc86348eb027184856bdd03f76acabb514f5667561212d491df"
+    },
+    "C": {
+      "ssim": 0.9844657716253913,
+      "deltaE76": 2.731619895889658,
+      "edgeError": 3.939855533181262,
+      "flatExcessPct": 0.0021713842574641335,
+      "rms": 5.7838992205678075,
+      "retainedPct": 99.45062773801845,
+      "sha256": "94367933fd1193de3d47079d484cab970539f2849d4b5801e3aa51496b80704c"
+    },
+    "AC": {
+      "ssim": 0.9883961124093953,
+      "deltaE76": 2.489665882048064,
+      "edgeError": 3.197182504705634,
+      "flatExcessPct": 0,
+      "rms": 5.378211981388747,
+      "retainedPct": 92.47508251098726,
+      "sha256": "946a2ccd2d8b232721ff6c29030671a960319a517a6c6f077c13f42101d01f3e"
+    },
+    "BC": {
+      "ssim": 0.9848141757872219,
+      "deltaE76": 2.6850472324844286,
+      "edgeError": 3.6827698323465725,
+      "flatExcessPct": 0.0021713842574641335,
+      "rms": 5.664863419187722,
+      "retainedPct": 97.40387956362937,
+      "sha256": "60d32135cf74c63ee0d5cd5304cc94b3596e17e7334d172ffe155fd30d866867"
+    },
+    "ABC": {
+      "ssim": 0.9886051493946292,
+      "deltaE76": 2.4548673980120332,
+      "edgeError": 2.962765267939458,
+      "flatExcessPct": 0,
+      "rms": 5.304159736878492,
+      "retainedPct": 91.20179922559298,
+      "sha256": "09d0527089f9de8be26315fbaf8464b1c89d8596aca4a22f3c8b68d45ee1a404"
+    },
+    "Fixed": {
+      "ssim": 0.9862994656345165,
+      "deltaE76": 2.5868832306828256,
+      "edgeError": 3.7836497176487596,
+      "flatExcessPct": 0.0006203955021326095,
+      "rms": 5.354677596001281,
+      "retainedPct": 92.0704230743413,
+      "sha256": "44f6b631c770e9e079d677635f5e63bea41dfba62a9b2df3222647d739ea91b9"
+    }
+  },
+  "overlapCheck": {
+    "name": "crop-elden-dancing-lion",
+    "changedInOverlap": 26670,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  }
+}

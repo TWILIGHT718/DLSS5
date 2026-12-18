@@ -1,0 +1,103 @@
+{
+  "file": "horizon-sunlit-ruins.jpg",
+  "size": "crop",
+  "x": 1280,
+  "y": 696,
+  "width": 1280,
+  "height": 768,
+  "tiles": 2,
+  "elapsed": 2.8021999999284746,
+  "at": "2026-12-18T17:23:54.036Z",
+  "postMs": 988.4667000000045,
+  "alpha": 0.8866292108946275,
+  "inputSHA": "ede8ccb4f318eb452b5da08d537d286c5e75971f81b4cc0cf8007dec3b7d4205",
+  "metrics": {
+    "Baseline": {
+      "ssim": 0.9599261274306363,
+      "deltaE76": 4.0037497277840455,
+      "edgeError": 11.534219127676481,
+      "flatExcessPct": 0.2238889510802642,
+      "rms": 10.007153203302876,
+      "retainedPct": 100,
+      "sha256": "96b83d00989c62b072bc9dda19df1573c6c141cc80dc9236539fd750fef57b37"
+    },
+    "A": {
+      "ssim": 0.9697757338416313,
+      "deltaE76": 3.754488439554095,
+      "edgeError": 10.114647419983283,
+      "flatExcessPct": 0.06473310976885899,
+      "rms": 9.337081846707212,
+      "retainedPct": 93.30407616449297,
+      "sha256": "41c6230f5c89ad5bfdb02b05576b70513b217e8d6ca38990c3a9c9da0dec6a36"
+    },
+    "B": {
+      "ssim": 0.9642929008412414,
+      "deltaE76": 3.767932298580482,
+      "edgeError": 10.520249434685038,
+      "flatExcessPct": 0.1499082542015682,
+      "rms": 9.188708130630635,
+      "retainedPct": 91.82139959242244,
+      "sha256": "9346ec4044f112dfd69c507f50d174e5d3da01f0f5cac6cbbfd275feef99c954"
+    },
+    "AB": {
+      "ssim": 0.9732299038127107,
+      "deltaE76": 3.6288551489979515,
+      "edgeError": 9.135874465392313,
+      "flatExcessPct": 0.03212319732890747,
+      "rms": 8.891154856611417,
+      "retainedPct": 88.84799378985103,
+      "sha256": "e8af289039f1b1aed19041090f2a21c19b4f3542a2df15f2204f7f53f2e44622"
+    },
+    "C": {
+      "ssim": 0.9601662990966008,
+      "deltaE76": 3.9793309130542283,
+      "edgeError": 11.504080277023082,
+      "flatExcessPct": 0.22096866041399987,
+      "rms": 9.969245309991186,
+      "retainedPct": 99.62119203592108,
+      "sha256": "2c0ddee52eb2ab48ca39d775d4f8e2adbebc280371319a5829b44bf5ff8f8bd9"
+    },
+    "AC": {
+      "ssim": 0.969945100372524,
+      "deltaE76": 3.7439067955071406,
+      "edgeError": 10.083415131798837,
+      "flatExcessPct": 0.06278624932468278,
+      "rms": 9.316833607423955,
+      "retainedPct": 93.10173850789974,
+      "sha256": "575320c446f069a68e758800947942e15382f602cd07bc01129e55874ac7708a"
+    },
+    "BC": {
+      "ssim": 0.9645145849015395,
+      "deltaE76": 3.744559143593648,
+      "edgeError": 10.490460485580991,
+      "flatExcessPct": 0.14747467864634795,
+      "rms": 9.152982506193299,
+      "retainedPct": 91.46439871803244,
+      "sha256": "a1a19fb6da674c6340a045c446d28cc7593e74545036f46cc40954848ae2703d"
+    },
+    "ABC": {
+      "ssim": 0.9733814839185864,
+      "deltaE76": 3.6187647338286473,
+      "edgeError": 9.107314070797289,
+      "flatExcessPct": 0.031636482217863415,
+      "rms": 8.872634347946072,
+      "retainedPct": 88.66292108946276,
+      "sha256": "152aa48791945c8ea3f5928d44796c90a2f8b08f0e9d766dd74e0d705a1fad8b"
+    },
+    "Fixed": {
+      "ssim": 0.9670458776686347,
+      "deltaE76": 3.576835898753709,
+      "edgeError": 10.255368224691164,
+      "flatExcessPct": 0.1435809577579955,
+      "rms": 8.893315831995972,
+      "retainedPct": 88.86958809684977,
+      "sha256": "8fef7e19b4b9bbb9ed78e3649fb1d5a13c8515d411c49534f523d97b82d5daf2"
+    }
+  },
+  "overlapCheck": {
+    "name": "crop-horizon-sunlit-ruins",
+    "changedInOverlap": 37343,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  }
+}

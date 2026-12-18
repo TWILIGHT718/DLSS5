@@ -1,0 +1,29 @@
+{
+  "name": "horizon-sunlit-ruins.jpg",
+  "gallery": "horizon-sunlit-ruins.jpg",
+  "width": 3840,
+  "height": 2160,
+  "mode": "native",
+  "mask": 7,
+  "count": 28,
+  "metrics": [
+    {
+      "ssim": 0.9662477340494496,
+      "deltaE76": 3.2943067725521655,
+      "edgeError": 9.041890032172482,
+      "flatExcessPct": 0.04846242533594752,
+      "rms": 7.75023174247804,
+      "retainedPct": 100
+    },
+    {
+      "ssim": 0.979153986242547,
+      "deltaE76": 2.886940381428569,
+      "edgeError": 6.758002308195386,
+      "flatExcessPct": 0.0037779847708131137,
+      "rms": 6.589401983551763,
+      "retainedPct": 85.02199937372303
+    }
+  ],
+  "seconds": 46.03489999997616,
+  "sourceSHA256": "12a815f88cb54dca5b286ba396aad2400d1a322d3a699ccfacf1ee5acff53887"
+}

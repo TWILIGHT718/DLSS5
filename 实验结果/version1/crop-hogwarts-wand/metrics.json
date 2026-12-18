@@ -1,0 +1,103 @@
+{
+  "file": "hogwarts-wand.jpg",
+  "size": "crop",
+  "x": 1280,
+  "y": 696,
+  "width": 1280,
+  "height": 768,
+  "tiles": 2,
+  "elapsed": 2.8467999999523164,
+  "at": "2026-12-18T17:23:48.050Z",
+  "postMs": 870.6043999999965,
+  "alpha": 0.9077884772519951,
+  "inputSHA": "03638fa1fde4681f28c0827a1e2bd9ef2130a41c7216498e34add8b305642783",
+  "metrics": {
+    "Baseline": {
+      "ssim": 0.9589440148182439,
+      "deltaE76": 5.035649842593798,
+      "edgeError": 10.068987978546978,
+      "flatExcessPct": 0.0009720503133242176,
+      "rms": 8.9566632747135,
+      "retainedPct": 100,
+      "sha256": "5282dc39a33fb1e027686fcd1523d0e8f6ebda15ed506acc3de046b8e509af0e"
+    },
+    "A": {
+      "ssim": 0.9653611818541579,
+      "deltaE76": 4.8457300085873145,
+      "edgeError": 8.301452504991211,
+      "flatExcessPct": 0,
+      "rms": 8.51055553981323,
+      "retainedPct": 95.01926419228326,
+      "sha256": "f6dd757a9cd86d8a7fab187a3c9e3af2f1518e6471dbadba033a0dc48220e0c6"
+    },
+    "B": {
+      "ssim": 0.9621545617370622,
+      "deltaE76": 4.715550879846479,
+      "edgeError": 9.044971797284152,
+      "flatExcessPct": 0.0006480335422161451,
+      "rms": 8.297136802078969,
+      "retainedPct": 92.63647127947176,
+      "sha256": "3d76646b016f662aabd05fec6b18a8ca1d0111a2fe4609864753945f94597ffb"
+    },
+    "AB": {
+      "ssim": 0.9671077829554673,
+      "deltaE76": 4.708658944033572,
+      "edgeError": 7.437961809248648,
+      "flatExcessPct": 0.00016200838555403629,
+      "rms": 8.184548534696148,
+      "retainedPct": 91.37943767298711,
+      "sha256": "910103614c6e57496b18e5b137637e87ca406c568477f2285c57811540fab3db"
+    },
+    "C": {
+      "ssim": 0.9597040933808334,
+      "deltaE76": 4.966301426318153,
+      "edgeError": 9.915009131237701,
+      "flatExcessPct": 0.0008100419277701814,
+      "rms": 8.835150362663958,
+      "retainedPct": 98.6433238771787,
+      "sha256": "92529ec9c2162995d06dfb1a0786599f00d1d0c27e11b9550ff04c87e2532ead"
+    },
+    "AC": {
+      "ssim": 0.965845692353864,
+      "deltaE76": 4.818092120310241,
+      "edgeError": 8.174739772808302,
+      "flatExcessPct": 0,
+      "rms": 8.449329854762132,
+      "retainedPct": 94.33568724880307,
+      "sha256": "b72aeae2650094e065b2212ad0192b732f08bc3055e4ebf0db0778b86f4c1509"
+    },
+    "BC": {
+      "ssim": 0.9628020706579055,
+      "deltaE76": 4.656456752362967,
+      "edgeError": 8.924493928226738,
+      "flatExcessPct": 0.00016200838555403629,
+      "rms": 8.19685191276745,
+      "retainedPct": 91.5168033156817,
+      "sha256": "66a1c16611cb1b4143e7db582f2b77f4c597a7a4c036d326d248050dcbddaa46"
+    },
+    "ABC": {
+      "ssim": 0.967532104988383,
+      "deltaE76": 4.682826400604551,
+      "edgeError": 7.331171899459483,
+      "flatExcessPct": 0,
+      "rms": 8.130755715411036,
+      "retainedPct": 90.77884772519951,
+      "sha256": "907fe5a2b07ac49098b2dc6dfd68963a4bd6392630c235a956066d438ccb6f2e"
+    },
+    "Fixed": {
+      "ssim": 0.9645800982533922,
+      "deltaE76": 4.590628316611785,
+      "edgeError": 9.1677778334828,
+      "flatExcessPct": 0.0006480335422161451,
+      "rms": 8.148398945092286,
+      "retainedPct": 90.97583212820884,
+      "sha256": "ff25d8265ef66af337b955235b1e9d81c662cb0790f08f4ff8abe436ce750a71"
+    }
+  },
+  "overlapCheck": {
+    "name": "crop-hogwarts-wand",
+    "changedInOverlap": 53457,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  }
+}

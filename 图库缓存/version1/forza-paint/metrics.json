@@ -1,0 +1,30 @@
+{
+  "name": "forza-paint.jpg",
+  "mode": "native",
+  "mask": 7,
+  "width": 3840,
+  "height": 2160,
+  "count": 28,
+  "metrics": [
+    {
+      "ssim": 0.9879828876222561,
+      "deltaE76": 2.087466511437603,
+      "edgeError": 9.74384902976635,
+      "flatExcessPct": 0.0007789282424279034,
+      "rms": 5.842486865862668,
+      "retainedPct": 100,
+      "sha256": "6a9ebe8a550a4a09eb386c071291b860c9218fba7d514d2f88b290ffdbc52757"
+    },
+    {
+      "ssim": 0.9908301146386529,
+      "deltaE76": 1.9097506113203182,
+      "edgeError": 6.526317982126139,
+      "flatExcessPct": 1.58964947434266e-05,
+      "rms": 5.016595129278506,
+      "retainedPct": 85.86403777114498,
+      "sha256": "46b0daf7b713984642b20bc828501c1fb33d7ef80b469441dce52f68b95cf44c"
+    }
+  ],
+  "gallery": "forza-paint.jpg",
+  "sourceSHA256": "d917cd1441c8bb440bedd9fb14830bc4278bd1bea6e45eebb5de2f78d12134b1"
+}

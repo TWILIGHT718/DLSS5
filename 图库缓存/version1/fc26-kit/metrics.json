@@ -1,0 +1,29 @@
+{
+  "name": "fc26-kit.jpg",
+  "gallery": "fc26-kit.jpg",
+  "width": 3840,
+  "height": 2160,
+  "mode": "native",
+  "mask": 7,
+  "count": 28,
+  "metrics": [
+    {
+      "ssim": 0.9914518878633714,
+      "deltaE76": 3.161310320925272,
+      "edgeError": 8.107988809383139,
+      "flatExcessPct": 0.008151967041874972,
+      "rms": 6.609517942981402,
+      "retainedPct": 100
+    },
+    {
+      "ssim": 0.9944783390198718,
+      "deltaE76": 2.814952072658536,
+      "edgeError": 4.7193681475353655,
+      "flatExcessPct": 3.267321459669328e-05,
+      "rms": 5.598674174529053,
+      "retainedPct": 84.70624064912697
+    }
+  ],
+  "seconds": 45.55709999990463,
+  "sourceSHA256": "c8e5eaaa58a97b7ed37ebeae45943c511feeeeb25754bf2159615af2753582d8"
+}

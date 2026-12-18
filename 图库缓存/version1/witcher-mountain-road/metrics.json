@@ -1,0 +1,29 @@
+{
+  "name": "witcher-mountain-road.jpg",
+  "gallery": "witcher-mountain-road.jpg",
+  "width": 3840,
+  "height": 2160,
+  "mode": "native",
+  "mask": 7,
+  "count": 28,
+  "metrics": [
+    {
+      "ssim": 0.9659421979773314,
+      "deltaE76": 4.257995485067648,
+      "edgeError": 14.5094277860129,
+      "flatExcessPct": 0.04922255705714739,
+      "rms": 9.992386581441814,
+      "retainedPct": 100
+    },
+    {
+      "ssim": 0.9826751455459194,
+      "deltaE76": 3.49825830786535,
+      "edgeError": 8.637542080764783,
+      "flatExcessPct": 0.004338877251704103,
+      "rms": 7.7128621633041385,
+      "retainedPct": 77.18738762197931
+    }
+  ],
+  "seconds": 45.808700000047686,
+  "sourceSHA256": "1a79d16cecd49ff8834b152a45de7de1e92f3f462c89d11a0f5ccbcad84a6ed8"
+}

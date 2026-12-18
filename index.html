@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DLSS 5 · 画质对比</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1><i aria-hidden="true"></i> DLSS 5 <span>画质对比</span></h1>
+  <select id="gallery" aria-label="游戏截图">
+<option value="" disabled>本地图片</option>
+<optgroup label="人物近景">
+<option value="requiem-grace-rain.jpg" selected title="参考图同一构图。看额前散发、眼窝到脸颊的过渡和皮衣领口">生化危机：安魂曲 · 格蕾丝雨街</option>
+<option value="requiem-grace-rim.jpg" title="看逆光发梢、眼睑、鼻翼暗部与半边脸的亮度">生化危机：安魂曲 · 格蕾丝冷光特写</option>
+<option value="hellblade-eye.jpg" title="看眼睑、泪光和面部彩绘的边缘">地狱之刃 II · 眼部特写</option>
+<option value="tlou-joel.jpg" title="看眼窝、胡茬、皱纹和暖红色侧光">最后生还者 Part I · 乔尔近景</option>
+<option value="tlou-double.jpg" title="比较同一冷光下两人的肤色、发际线和衣料">最后生还者 Part I · 蓝光双人像</option>
+<option value="hogwarts-wand.jpg" title="观察老年面部、衬衫和围巾在局部紫光下的明暗变化">霍格沃茨之遗 · 魔杖照明</option>
+</optgroup>
+<optgroup label="衣料、绒毛与反射">
+<option value="fc26-kit.jpg" title="看球衣胸前织物与衣褶，核对衣服标记是否变形">EA SPORTS FC 26 · 球衣与球员</option>
+<option value="starfield-quilt.jpg" title="比较面部、红色亮面袖子和黑色背心对同一室内光的响应">星空 · 对话与绗缝外套</option>
+<option value="rift-fur.jpg" title="观察耳缘毛发、围巾和机器人金属外壳">瑞奇与叮当 · 逆光绒毛</option>
+<option value="forza-paint.jpg" title="追踪车门曲面上的高光和轮毂细边">极限竞速：地平线 5 · 车漆反射</option>
+</optgroup>
+<optgroup label="艾尔登法环">
+<option value="elden-grafted.jpg" title="冠饰、乱发、衣袍和皮肤同时受灰天光照">艾尔登法环 · 接肢葛瑞克</option>
+<option value="elden-crystal.jpg" title="比较晶体棱线、火光和岩壁暗部">艾尔登法环 · 火把与结晶</option>
+<option value="elden-dancing-lion.jpg" title="鬃毛与雕刻面具的交界、金属反光">黄金树幽影 · 舞狮近景</option>
+</optgroup>
+<optgroup label="火光、街区与环境">
+<option value="hellblade-fire.jpg" title="比较火焰亮部、积雪和人物剪影是否保留层次">地狱之刃 II · 火焰与雪地</option>
+<option value="cp-neon-gate.jpg" title="看霓虹招牌与阴影交界">赛博朋克 2077 · 霓虹街口</option>
+<option value="cp-sunlit-boulevard.jpg" title="看逆光下的街区明暗">赛博朋克 2077 · 逆光大道</option>
+<option value="horizon-sunlit-ruins.jpg" title="看光束穿过建筑与植被">地平线 西之绝境 · 遗迹光束</option>
+<option value="witcher-market-square.jpg" title="看人群、屋瓦和街面细节">巫师 3 · 市集街道</option>
+<option value="witcher-mountain-road.jpg" title="看马匹、山路与远景的层次">巫师 3 · 山路骑行</option>
+</optgroup>
+</select>
+  <button id="pick">打开图片</button>
+  <input id="file" type="file" accept="image/png,image/jpeg,image/webp,image/bmp" hidden>
+  <select id="maxsize" aria-label="推理方式">
+    <option value="native">原尺寸 · 分块</option><option value="whole">原尺寸 · 整帧</option><option value="preview">快速预览 · 768 px</option>
+  </select>
+  <button id="run" class="primary">重新推理</button>
+  <button id="history">已保存</button>
+</header>
+<main>
+  <div class="toolbar">
+    <div class="group" id="modes" aria-label="查看方式">
+      <button data-mode="0"><kbd>1</kbd> 原图</button>
+      <button data-mode="1"><kbd>2</kbd> DLSS 5</button>
+      <button data-mode="2"><kbd>3</kbd> 优化版</button>
+      <button data-mode="3">左右对比</button>
+    </div>
+    <select id="pair" aria-label="左右对比组合">
+      <option value="01">原图 / DLSS 5</option><option value="12" selected>DLSS 5 / 优化版</option><option value="02">原图 / 优化版</option>
+    </select>
+    <div class="spacer"></div>
+    <button id="region" aria-pressed="false">框选放大</button>
+    <div class="group">
+      <button id="fit">全图</button><button id="zoom">1:1</button>
+      <button id="minus" aria-label="缩小">−</button><output id="ratio">100%</output><button id="plus" aria-label="放大">＋</button>
+    </div>
+  </div>
+  <section id="viewer" aria-label="对比画布">
+    <canvas id="display"></canvas>
+    <div id="selection" hidden></div>
+    <div id="divider" hidden>
+      <span id="left"></span><span id="right"></span>
+      <div id="axis"></div>
+      <input type="range" id="split" min="0" max="100" value="50" aria-label="分隔线位置">
+    </div>
+  </section>
+  <footer><strong id="filename"></strong><span id="dimensions"></span><span id="state" role="status"></span>
+    <div class="spacer"></div><button id="metrics">量化指标</button><button id="save">保存三图</button>
+  </footer>
+</main>
+<dialog id="info"><form method="dialog"><h2 id="title"></h2><button aria-label="关闭">×</button></form><div id="content"></div></dialog>
+<script type="module" src="/app.js"></script>
+</body></html>

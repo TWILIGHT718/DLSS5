@@ -1,0 +1,29 @@
+{
+  "name": "tlou-double.jpg",
+  "gallery": "tlou-double.jpg",
+  "width": 3840,
+  "height": 2160,
+  "mode": "native",
+  "mask": 7,
+  "count": 28,
+  "metrics": [
+    {
+      "ssim": 0.9758088330092822,
+      "deltaE76": 3.8068017925742144,
+      "edgeError": 14.303694459672583,
+      "flatExcessPct": 0.002730085683045073,
+      "rms": 8.07001619042102,
+      "retainedPct": 100
+    },
+    {
+      "ssim": 0.9828173911881725,
+      "deltaE76": 3.5073882088999904,
+      "edgeError": 8.724695919091602,
+      "flatExcessPct": 0.0002776358321740752,
+      "rms": 7.271100878001457,
+      "retainedPct": 90.10020186368568
+    }
+  ],
+  "seconds": 45.6075,
+  "sourceSHA256": "d731581d242bc5c2e40c8d53f72e2458e3edaf75ec051b3cea48a5242235f1e6"
+}

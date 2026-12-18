@@ -1,0 +1,103 @@
+{
+  "file": "rift-fur.jpg",
+  "size": "crop",
+  "x": 1280,
+  "y": 696,
+  "width": 1280,
+  "height": 768,
+  "tiles": 2,
+  "elapsed": 2.903299999952316,
+  "at": "2026-12-18T17:24:14.326Z",
+  "postMs": 517.5806000000011,
+  "alpha": 0.8452336401363502,
+  "inputSHA": "69b414a95d50f6d42686b8ccd5066d20760971b7e325122c23830ffce1b63238",
+  "metrics": {
+    "Baseline": {
+      "ssim": 0.9805341359257628,
+      "deltaE76": 4.155878704412346,
+      "edgeError": 9.510366268312314,
+      "flatExcessPct": 0.130703634798093,
+      "rms": 9.677627575547321,
+      "retainedPct": 100,
+      "sha256": "c6c3050214ba150f19a4592ffcb8c19f6d1d5e88c5a96a8a8dc0279e9381e91f"
+    },
+    "A": {
+      "ssim": 0.9856327467532812,
+      "deltaE76": 3.9747833133327233,
+      "edgeError": 8.173896551136936,
+      "flatExcessPct": 0.03043783276119974,
+      "rms": 9.140274265439793,
+      "retainedPct": 94.44746859793126,
+      "sha256": "1cbfca1dc7de8858882764be0a309fd4114ee095a8381acde9d205dc2babe069"
+    },
+    "B": {
+      "ssim": 0.9851337132432223,
+      "deltaE76": 3.723063439299805,
+      "edgeError": 7.557046488091952,
+      "flatExcessPct": 0.047203056153732215,
+      "rms": 8.144077912543134,
+      "retainedPct": 84.1536611010012,
+      "sha256": "bbe32bae8ef1b28f38ab343954ea805202e354365d43eb34bf079ab98dd514b5"
+    },
+    "AB": {
+      "ssim": 0.9885731519262717,
+      "deltaE76": 3.7590841423730197,
+      "edgeError": 6.449233828282849,
+      "flatExcessPct": 0.00439476729707162,
+      "rms": 8.36970987080183,
+      "retainedPct": 86.48514117188971,
+      "sha256": "718ee88c89b587f91e0d70fb339a4ffdc8a43a3c5117993cf06e5fd3816bdced"
+    },
+    "C": {
+      "ssim": 0.9818182577420245,
+      "deltaE76": 4.071574070733571,
+      "edgeError": 9.03511543236155,
+      "flatExcessPct": 0.12272794599970376,
+      "rms": 9.254453284714248,
+      "retainedPct": 95.62729307849874,
+      "sha256": "00e21bbd01230f13d07c96c5407b6338ec5ad49dc593f54b91fc4f53a7bfddfd"
+    },
+    "AC": {
+      "ssim": 0.9863742185308216,
+      "deltaE76": 3.9316780953266255,
+      "edgeError": 7.794634779169162,
+      "flatExcessPct": 0.030112294442898136,
+      "rms": 8.900267335303218,
+      "retainedPct": 91.9674503469396,
+      "sha256": "3cff74121b72588f2cbd8538a02abf7a052f1eb0aa5b85c55d4f9d18f456d875"
+    },
+    "BC": {
+      "ssim": 0.9859927781817213,
+      "deltaE76": 3.65284383880111,
+      "edgeError": 7.2262102660117895,
+      "flatExcessPct": 0.043296596334113,
+      "rms": 7.835262758974337,
+      "retainedPct": 80.96263983925019,
+      "sha256": "2e49b3572a8f04b4d6af3aedc1f984667b398c1d498f999f9436940ddfbf7fb3"
+    },
+    "ABC": {
+      "ssim": 0.9891176788987833,
+      "deltaE76": 3.721822913207581,
+      "edgeError": 6.1745053753340295,
+      "flatExcessPct": 0.00439476729707162,
+      "rms": 8.179856383563783,
+      "retainedPct": 84.52336401363502,
+      "sha256": "f5864a1cfe9ad0db7c348329839361ed643b31bb8c89422f537cb975922e6240"
+    },
+    "Fixed": {
+      "ssim": 0.985375150489456,
+      "deltaE76": 3.5663868118871975,
+      "edgeError": 8.053897401416855,
+      "flatExcessPct": 0.06771197020673311,
+      "rms": 8.193784943962058,
+      "retainedPct": 84.66728937436567,
+      "sha256": "3fd537d75d929351dde2dbeb86179a4fae80e69b329fc922e632f2dccd3c82b9"
+    }
+  },
+  "overlapCheck": {
+    "name": "crop-rift-fur",
+    "changedInOverlap": 41260,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  }
+}

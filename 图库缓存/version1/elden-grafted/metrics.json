@@ -1,0 +1,29 @@
+{
+  "name": "elden-grafted.jpg",
+  "width": 3840,
+  "height": 2160,
+  "mode": "native",
+  "mask": 7,
+  "count": 28,
+  "metrics": [
+    {
+      "ssim": 0.9829809387357303,
+      "deltaE76": 2.0455397119173844,
+      "edgeError": 8.540065999971029,
+      "flatExcessPct": 0.002903116505719647,
+      "rms": 6.324085934099692,
+      "retainedPct": 100
+    },
+    {
+      "ssim": 0.9879355220919054,
+      "deltaE76": 1.8418891208330992,
+      "edgeError": 6.219781649402269,
+      "flatExcessPct": 8.120605610404607e-05,
+      "rms": 5.496042837045664,
+      "retainedPct": 86.90651731044338
+    }
+  ],
+  "seconds": 45.70820000004768,
+  "gallery": "elden-grafted.jpg",
+  "sourceSHA256": "5f5b1e1cdf77d51c46b262b351f98e401ac01c562d95e912ecd1de179f2a6a5e"
+}

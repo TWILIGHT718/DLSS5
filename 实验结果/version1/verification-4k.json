@@ -1,0 +1,22 @@
+{
+  "sampleStatus": "已完成 · 已保存至 对比结果/20261219-013137-89f9d1",
+  "sample": {
+    "width": 3840,
+    "height": 2160,
+    "changed": 8082140,
+    "meanAbsRGB": 3.9939603829089507,
+    "sha": "a548c1126d417d640e732f950a3c4c2996647f1ae5965797292fdab79eec0abe"
+  },
+  "firstSeconds": 106.822,
+  "originalPixelsIdentical": true,
+  "physicalPixelRatio": 1,
+  "zoomSliderAt20": true,
+  "uploadStatus": "已完成 · 已保存至 对比结果/20261219-013243-32b0aa",
+  "upload": {
+    "width": 3840,
+    "height": 2160,
+    "changed": 7961908,
+    "meanAbsRGB": 3.8384397505144032,
+    "sha": "6f86f5c6239d860c5ee2f987855f26f760255975bb12be0222083d43426b7069"
+  }
+}

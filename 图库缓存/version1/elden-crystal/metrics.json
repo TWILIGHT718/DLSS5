@@ -1,0 +1,29 @@
+{
+  "name": "elden-crystal.jpg",
+  "gallery": "elden-crystal.jpg",
+  "width": 3840,
+  "height": 2160,
+  "mode": "native",
+  "mask": 7,
+  "count": 28,
+  "metrics": [
+    {
+      "ssim": 0.9829238376721515,
+      "deltaE76": 3.127268993024373,
+      "edgeError": 8.63380807430265,
+      "flatExcessPct": 0.0021902618987208133,
+      "rms": 5.580891123040984,
+      "retainedPct": 100
+    },
+    {
+      "ssim": 0.989030206326129,
+      "deltaE76": 2.7835858941446627,
+      "edgeError": 4.773140950868108,
+      "flatExcessPct": 4.9219368510580074e-05,
+      "rms": 4.588241374648574,
+      "retainedPct": 82.21341849343366
+    }
+  ],
+  "seconds": 45.415599999904636,
+  "sourceSHA256": "ebdff07e3b91ff0198549bdeb29fc3603d68139205b95c4cdea5d4fbc879e237"
+}

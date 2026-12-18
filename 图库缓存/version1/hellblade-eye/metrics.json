@@ -1,0 +1,29 @@
+{
+  "name": "hellblade-eye.jpg",
+  "gallery": "hellblade-eye.jpg",
+  "width": 3840,
+  "height": 2160,
+  "mode": "native",
+  "mask": 7,
+  "count": 28,
+  "metrics": [
+    {
+      "ssim": 0.9714035047151204,
+      "deltaE76": 1.5494532115277857,
+      "edgeError": 7.782484959078707,
+      "flatExcessPct": 0,
+      "rms": 4.551704317392062,
+      "retainedPct": 100
+    },
+    {
+      "ssim": 0.9738115445538109,
+      "deltaE76": 1.4729683002041771,
+      "edgeError": 6.349291277410134,
+      "flatExcessPct": 0,
+      "rms": 4.322680558404142,
+      "retainedPct": 94.96839550599057
+    }
+  ],
+  "seconds": 40.02679999995232,
+  "sourceSHA256": "5b18268b9a24b3782b91b25e28f8fae1ff50cea1ff13a3eb9bd5e395cca10800"
+}

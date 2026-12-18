@@ -1,0 +1,29 @@
+{
+  "name": "elden-dancing-lion.jpg",
+  "gallery": "elden-dancing-lion.jpg",
+  "width": 3840,
+  "height": 2160,
+  "mode": "native",
+  "mask": 7,
+  "count": 28,
+  "metrics": [
+    {
+      "ssim": 0.9868002477941018,
+      "deltaE76": 2.236000546146363,
+      "edgeError": 7.660808175256365,
+      "flatExcessPct": 0.0016856082208236668,
+      "rms": 5.976824249055878,
+      "retainedPct": 100
+    },
+    {
+      "ssim": 0.9915060226927558,
+      "deltaE76": 1.8640825043105527,
+      "edgeError": 4.495523513747774,
+      "flatExcessPct": 5.618694069412223e-05,
+      "rms": 4.848036384983456,
+      "retainedPct": 81.11391908084414
+    }
+  ],
+  "seconds": 45.65770000004768,
+  "sourceSHA256": "d4e1caa399b4aec6de8f350a8c0ffcbccebf452ef2f6385a95911ceaeb5c4ae8"
+}

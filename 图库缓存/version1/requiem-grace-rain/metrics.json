@@ -1,0 +1,30 @@
+{
+  "name": "requiem-grace-rain.jpg",
+  "mode": "native",
+  "mask": 7,
+  "width": 3840,
+  "height": 2160,
+  "count": 28,
+  "metrics": [
+    {
+      "ssim": 0.9717258020277169,
+      "deltaE76": 2.257353849050183,
+      "edgeError": 8.421008189729184,
+      "flatExcessPct": 0.0029411769764666282,
+      "rms": 6.1655494164072655,
+      "retainedPct": 100,
+      "sha256": "a548c1126d417d640e732f950a3c4c2996647f1ae5965797292fdab79eec0abe"
+    },
+    {
+      "ssim": 0.9791397832476259,
+      "deltaE76": 2.081603270502177,
+      "edgeError": 6.041932137554846,
+      "flatExcessPct": 0.00022359824967290156,
+      "rms": 5.558745413081187,
+      "retainedPct": 90.1581519773193,
+      "sha256": "b56dfde8833e0aafe528fbcd4e9f072abaef8cf36945cbc1c9746610d6768ab0"
+    }
+  ],
+  "gallery": "requiem-grace-rain.jpg",
+  "sourceSHA256": "8d94795df55102affadf67fa779003c466405f4f9c42c46b933a5418f530cc81"
+}

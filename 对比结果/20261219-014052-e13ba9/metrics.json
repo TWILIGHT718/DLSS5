@@ -1,0 +1,28 @@
+{
+  "name": "requiem-grace-rim.jpg",
+  "gallery": "requiem-grace-rim.jpg",
+  "width": 3840,
+  "height": 2160,
+  "mode": "native",
+  "mask": 7,
+  "count": 28,
+  "metrics": [
+    {
+      "ssim": 0.9818208092941798,
+      "deltaE76": 1.0551944317921125,
+      "edgeError": 7.944346409366759,
+      "flatExcessPct": 0.00042107833951967596,
+      "rms": 3.45803037797121,
+      "retainedPct": 100
+    },
+    {
+      "ssim": 0.9860808528629168,
+      "deltaE76": 0.9715813110039491,
+      "edgeError": 6.192359023738157,
+      "flatExcessPct": 0,
+      "rms": 3.1382921527985363,
+      "retainedPct": 90.75374735833697
+    }
+  ],
+  "seconds": 42.24689999997616
+}

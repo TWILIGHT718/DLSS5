@@ -1,0 +1,30 @@
+{
+  "name": "cp-neon-gate.jpg",
+  "mode": "native",
+  "mask": 7,
+  "width": 3840,
+  "height": 2160,
+  "count": 28,
+  "metrics": [
+    {
+      "ssim": 0.9854488484220547,
+      "deltaE76": 3.3243382526341514,
+      "edgeError": 5.200706045797681,
+      "flatExcessPct": 0.0007644871087191159,
+      "rms": 6.83693195221084,
+      "retainedPct": 100,
+      "sha256": "2e77975ae91a463949723149112cb6fbd256353ece4b573fa5729dafe30ba3b1"
+    },
+    {
+      "ssim": 0.9900135683466592,
+      "deltaE76": 3.0033222497827508,
+      "edgeError": 3.083891777136298,
+      "flatExcessPct": 1.560177772896155e-05,
+      "rms": 5.9394130588470935,
+      "retainedPct": 86.87249047325216,
+      "sha256": "455ce4069c83a776b82dd89b1805ae68b2f8307e49ddd3b45e33a543ffb5d81c"
+    }
+  ],
+  "gallery": "cp-neon-gate.jpg",
+  "sourceSHA256": "fbfc98fd86b3a107234cecada592196b79b7dfcb218520a15feaa565fc5de562"
+}

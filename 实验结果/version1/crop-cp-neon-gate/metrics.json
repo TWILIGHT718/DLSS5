@@ -1,0 +1,103 @@
+{
+  "file": "cp-neon-gate.jpg",
+  "size": "crop",
+  "x": 1280,
+  "y": 696,
+  "width": 1280,
+  "height": 768,
+  "tiles": 2,
+  "elapsed": 44.54269999992847,
+  "at": "2026-12-18T17:22:49.999Z",
+  "postMs": 605.8851999999999,
+  "alpha": 0.9263662656122406,
+  "inputSHA": "84543626823259e701e5bdb17bbf2419e260f49d3a0c5acfb56f1443486d3933",
+  "metrics": {
+    "Baseline": {
+      "ssim": 0.9839737686381844,
+      "deltaE76": 4.7133317276256035,
+      "edgeError": 5.44327243133869,
+      "flatExcessPct": 0.002369396870026735,
+      "rms": 9.073901098884853,
+      "retainedPct": 100,
+      "sha256": "c5d9d84cfe01a20ac2437843f246e9867add0cb0d8942a4291000617f58c1de6"
+    },
+    "A": {
+      "ssim": 0.9871080798912649,
+      "deltaE76": 4.550091104195825,
+      "edgeError": 4.124452658088826,
+      "flatExcessPct": 0.0003948994783377891,
+      "rms": 8.728290649255305,
+      "retainedPct": 96.19115917329073,
+      "sha256": "0dd4b72a8748c5bc25f247293dbc6354eb0e6a723e0d338e192ce537fa97b0e1"
+    },
+    "B": {
+      "ssim": 0.9856309434953123,
+      "deltaE76": 4.512308670703789,
+      "edgeError": 4.937004638015151,
+      "flatExcessPct": 0.0003948994783377891,
+      "rms": 8.558659616581833,
+      "retainedPct": 94.32172031976035,
+      "sha256": "8e705bff301d4afc92b066c9a3af39fac99e05a0dab0b9036af482338fbeccdf"
+    },
+    "AB": {
+      "ssim": 0.988085040378786,
+      "deltaE76": 4.4602497419830724,
+      "edgeError": 3.733233452719899,
+      "flatExcessPct": 0,
+      "rms": 8.468490059817581,
+      "retainedPct": 93.3279960573774,
+      "sha256": "3929534d0407fb021cde6f892babe860671169f92ecc4551cfb0e86d13493fed"
+    },
+    "C": {
+      "ssim": 0.9845546112865036,
+      "deltaE76": 4.659929915546297,
+      "edgeError": 4.989159116180506,
+      "flatExcessPct": 0.002369396870026735,
+      "rms": 8.89720531309439,
+      "retainedPct": 98.05270319937497,
+      "sha256": "020b6b1f0c42fa8dc9896313e60873fad8c781ac6d445c504b077ee4de3eaf03"
+    },
+    "AC": {
+      "ssim": 0.9874035244592491,
+      "deltaE76": 4.528053208183867,
+      "edgeError": 3.727646521968743,
+      "flatExcessPct": 0.0003948994783377891,
+      "rms": 8.639928035514872,
+      "retainedPct": 95.217348540163,
+      "sha256": "1154bfbb490aaf4b62c90f42bf3c8e36fc27dd39397936e27e5a44904e741ed0"
+    },
+    "BC": {
+      "ssim": 0.9859665150230875,
+      "deltaE76": 4.47224271035651,
+      "edgeError": 4.551491125990287,
+      "flatExcessPct": 0.0003948994783377891,
+      "rms": 8.455833809889146,
+      "retainedPct": 93.18851635850798,
+      "sha256": "40e5d12a6a2cfdcb69dce060b59051e35565ef5e3403f2a2ccec6c4069531b16"
+    },
+    "ABC": {
+      "ssim": 0.9882704644198383,
+      "deltaE76": 4.441804834982078,
+      "edgeError": 3.3948633309177927,
+      "flatExcessPct": 0,
+      "rms": 8.405755875508769,
+      "retainedPct": 92.63662656122406,
+      "sha256": "0c97d15fca0754dc5b2d0daf78e273a2180716c23b95806ef8f673ac5b2d4b47"
+    },
+    "Fixed": {
+      "ssim": 0.985909373342274,
+      "deltaE76": 4.343093921975017,
+      "edgeError": 5.016933014132367,
+      "flatExcessPct": 0.0015795979133511565,
+      "rms": 8.374666030829509,
+      "retainedPct": 92.29399725173026,
+      "sha256": "fa6d8363199460d21d10675c1743620ea2dec759dd4fe6ad09fa242b227afe3e"
+    }
+  },
+  "overlapCheck": {
+    "name": "crop-cp-neon-gate",
+    "changedInOverlap": 33258,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  }
+}

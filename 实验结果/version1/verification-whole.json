@@ -1,0 +1,20 @@
+{
+  "sampleStatus": "已完成 · 已保存至 对比结果/20261219-013514-21ce96",
+  "sample": {
+    "width": 3840,
+    "height": 2160,
+    "changed": 8263697,
+    "meanAbsRGB": 6.006301962770062,
+    "sha": "cd4f655d8afc11425c9506ced433822ff4361d517f284b84676ec3b627e37a22"
+  },
+  "firstSeconds": 143.141,
+  "originalPixelsIdentical": true,
+  "physicalPixelRatio": 1,
+  "zoomSliderAt20": true,
+  "parity": {
+    "width": 832,
+    "height": 433,
+    "mismatches": 0,
+    "max": 0
+  }
+}

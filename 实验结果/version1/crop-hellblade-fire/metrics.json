@@ -1,0 +1,103 @@
+{
+  "file": "hellblade-fire.jpg",
+  "size": "crop",
+  "x": 1280,
+  "y": 696,
+  "width": 1280,
+  "height": 768,
+  "tiles": 2,
+  "elapsed": 2.758399999976158,
+  "at": "2026-12-18T17:23:41.801Z",
+  "postMs": 699.5763000000006,
+  "alpha": 0.797645413954354,
+  "inputSHA": "354203a5f8f6df38f047a4084bbd7f08c4878def71e7ca535199bf90385d6733",
+  "metrics": {
+    "Baseline": {
+      "ssim": 0.9692730421251377,
+      "deltaE76": 15.640729124074605,
+      "edgeError": 5.080493165013713,
+      "flatExcessPct": 0.02612129077670971,
+      "rms": 22.46280350038715,
+      "retainedPct": 100,
+      "sha256": "023243872f7b2db1d0fa2843f5a674b38d3fdfc996cf53eacbb8ab228e3938e3"
+    },
+    "A": {
+      "ssim": 0.9766480509896541,
+      "deltaE76": 14.942326215720122,
+      "edgeError": 4.046091785726034,
+      "flatExcessPct": 0.0038494533776203778,
+      "rms": 21.521799735090653,
+      "retainedPct": 95.8108356097213,
+      "sha256": "6f5b1a2a49c1cb8d5b995cfaa736cef92b394e12570f0a329b2811d38aff30dc"
+    },
+    "B": {
+      "ssim": 0.9839670410603903,
+      "deltaE76": 9.380915372285306,
+      "edgeError": 3.781826768513673,
+      "flatExcessPct": 0.0002749609555443127,
+      "rms": 13.611846379426135,
+      "retainedPct": 60.59727308388524,
+      "sha256": "ed736ea2c6a3000e5e3016c354772d80a29c5d68a60a614158409de86f5d4b9a"
+    },
+    "AB": {
+      "ssim": 0.9851307046878834,
+      "deltaE76": 12.477658371714972,
+      "edgeError": 2.91324597546943,
+      "flatExcessPct": 0,
+      "rms": 17.99111985987508,
+      "retainedPct": 80.09294057869936,
+      "sha256": "642b458e2c7f49bee3099966a4de0be4adaa778a526592255eca169260b8b09d"
+    },
+    "C": {
+      "ssim": 0.9704039623500249,
+      "deltaE76": 15.429429271497506,
+      "edgeError": 4.95894400567503,
+      "flatExcessPct": 0.02612129077670971,
+      "rms": 22.283215235851564,
+      "retainedPct": 99.20050823338909,
+      "sha256": "8eb28980fb4a55d7ce260e1263af014ec452fa2af48a9d680f2f89bc6c975c96"
+    },
+    "AC": {
+      "ssim": 0.9772143341502602,
+      "deltaE76": 14.851968033235533,
+      "edgeError": 3.9626327357399225,
+      "flatExcessPct": 0.0038494533776203778,
+      "rms": 21.444316774470295,
+      "retainedPct": 95.4658966504368,
+      "sha256": "31b73163a45f56f737bbaa77d941a4986ab5c11382376f948c8eaa70c0831117"
+    },
+    "BC": {
+      "ssim": 0.9848325646633197,
+      "deltaE76": 9.225482773482176,
+      "edgeError": 3.67435719016725,
+      "flatExcessPct": 0.0002749609555443127,
+      "rms": 13.430196999558127,
+      "retainedPct": 59.78860563565298,
+      "sha256": "ecffef7b6c83c74e1d36b243c45e5947a3ff8cd260fa0fa30df6bf3f6701def1"
+    },
+    "ABC": {
+      "ssim": 0.9855662583617021,
+      "deltaE76": 12.399186326099864,
+      "edgeError": 2.8412718401902355,
+      "flatExcessPct": 0,
+      "rms": 17.91735219664162,
+      "retainedPct": 79.7645413954354,
+      "sha256": "b6d47a4ddc696320c8a3e52d688beb5fd06e257b7c8534fa538cf030e8601012"
+    },
+    "Fixed": {
+      "ssim": 0.9795664843967907,
+      "deltaE76": 12.201553495864857,
+      "edgeError": 4.0822955673239,
+      "flatExcessPct": 0.007423945799696443,
+      "rms": 17.930735310780335,
+      "retainedPct": 79.82412039739962,
+      "sha256": "3305dd522ef9f0ecc88558a2649195db5e68410a44a409de16a916f1bb82d128"
+    }
+  },
+  "overlapCheck": {
+    "name": "crop-hellblade-fire",
+    "changedInOverlap": 128966,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  }
+}

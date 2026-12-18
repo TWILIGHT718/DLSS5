@@ -1,0 +1,103 @@
+{
+  "file": "requiem-grace-rain.jpg",
+  "size": "crop",
+  "x": 1280,
+  "y": 696,
+  "width": 1280,
+  "height": 768,
+  "tiles": 2,
+  "elapsed": 3.0372000000476835,
+  "at": "2026-12-18T17:24:01.145Z",
+  "postMs": 552.9196000000011,
+  "alpha": 0.907418881856998,
+  "inputSHA": "2a4399be29250f325e337f2d4e2784db9b45bf4ca8266403c0a2065994c92a33",
+  "metrics": {
+    "Baseline": {
+      "ssim": 0.9490813847020072,
+      "deltaE76": 2.6032312242326245,
+      "edgeError": 14.131558872947311,
+      "flatExcessPct": 0.008819910036917624,
+      "rms": 7.243914930550354,
+      "retainedPct": 100,
+      "sha256": "84a84e476b561d260efdef59ae0a6e74ff15718448b5bc7d563964d0f5a5af07"
+    },
+    "A": {
+      "ssim": 0.9573609701762498,
+      "deltaE76": 2.4952594446011784,
+      "edgeError": 11.285121887278104,
+      "flatExcessPct": 0.0006999928600728273,
+      "rms": 6.839541584638486,
+      "retainedPct": 94.4177513155701,
+      "sha256": "dd580ae386637e4671a1edaece9cad1ea566c1d51c9f03691ae7e15831a92e16"
+    },
+    "B": {
+      "ssim": 0.9508614187586965,
+      "deltaE76": 2.555235132188195,
+      "edgeError": 12.305888179745542,
+      "flatExcessPct": 0.007139927172742838,
+      "rms": 6.984483190538194,
+      "retainedPct": 96.41862525306534,
+      "sha256": "ddc6d5b0cccee744161908c3d796a9dbba7a0118e5362177007799d6287bd2cc"
+    },
+    "AB": {
+      "ssim": 0.9583318587012997,
+      "deltaE76": 2.4722757973969625,
+      "edgeError": 9.81828090066519,
+      "flatExcessPct": 0.0002799971440291309,
+      "rms": 6.704103868568532,
+      "retainedPct": 92.54807563096533,
+      "sha256": "d9fa0ca9d353df5b18070eb989961d2af78b979e51eabe6cc616c5cb5c1cfae9"
+    },
+    "C": {
+      "ssim": 0.9514663384726998,
+      "deltaE76": 2.534274100771427,
+      "edgeError": 13.013116099898626,
+      "flatExcessPct": 0.008399914320873928,
+      "rms": 6.9700899562689225,
+      "retainedPct": 96.21993111588586,
+      "sha256": "b5de33c7ea4a50fc82ad890c9bc64569e7a937a526f599a04994374892bf5ef7"
+    },
+    "AC": {
+      "ssim": 0.9585393683784242,
+      "deltaE76": 2.4643930941362533,
+      "edgeError": 10.354342106126683,
+      "flatExcessPct": 0.0006999928600728273,
+      "rms": 6.6980861834189485,
+      "retainedPct": 92.46500335295991,
+      "sha256": "75a689cc1ba08cdc402edb0a8d0a808f9f61a93ca1d12cbaa8e5a3744ce401a2"
+    },
+    "BC": {
+      "ssim": 0.9530871585642526,
+      "deltaE76": 2.489635100046391,
+      "edgeError": 11.351181872038875,
+      "flatExcessPct": 0.0069999286007282726,
+      "rms": 6.7309726114438275,
+      "retainedPct": 92.91899029703879,
+      "sha256": "26b9e90ba4d302bc248538dd0f0b7836a8de360eb0dd5210bcb9de1c2811b779"
+    },
+    "ABC": {
+      "ssim": 0.9594494378422381,
+      "deltaE76": 2.4421887769430097,
+      "edgeError": 9.019412341134377,
+      "flatExcessPct": 0.0002799971440291309,
+      "rms": 6.573265186547216,
+      "retainedPct": 90.7418881856998,
+      "sha256": "9cd0f33810a54671dd59f3cbca3822fb12faf56cc44d431dbe1019906a0e58ca"
+    },
+    "Fixed": {
+      "ssim": 0.9554021312013051,
+      "deltaE76": 2.413985438628925,
+      "edgeError": 12.856134621769533,
+      "flatExcessPct": 0.005179947164538921,
+      "rms": 6.607495382192442,
+      "retainedPct": 91.21442542520911,
+      "sha256": "703fc1f37d4505c4e24c375d8cff13e660255db6967bd5cacec25f75cfa84224"
+    }
+  },
+  "overlapCheck": {
+    "name": "crop-requiem-grace-rain",
+    "changedInOverlap": 66527,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  }
+}

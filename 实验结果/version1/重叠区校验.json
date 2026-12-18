@@ -1,0 +1,116 @@
+[
+  {
+    "name": "crop-cp-neon-gate",
+    "changedInOverlap": 33258,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  },
+  {
+    "name": "crop-cp-sunlit-boulevard",
+    "changedInOverlap": 113269,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  },
+  {
+    "name": "crop-elden-crystal",
+    "changedInOverlap": 50063,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  },
+  {
+    "name": "crop-elden-dancing-lion",
+    "changedInOverlap": 26670,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  },
+  {
+    "name": "crop-elden-grafted",
+    "changedInOverlap": 80371,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  },
+  {
+    "name": "crop-fc26-kit",
+    "changedInOverlap": 25031,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  },
+  {
+    "name": "crop-forza-paint",
+    "changedInOverlap": 59209,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  },
+  {
+    "name": "crop-hellblade-eye",
+    "changedInOverlap": 5232,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  },
+  {
+    "name": "crop-hellblade-fire",
+    "changedInOverlap": 128966,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  },
+  {
+    "name": "crop-hogwarts-wand",
+    "changedInOverlap": 53457,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  },
+  {
+    "name": "crop-horizon-sunlit-ruins",
+    "changedInOverlap": 37343,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  },
+  {
+    "name": "crop-requiem-grace-rain",
+    "changedInOverlap": 66527,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  },
+  {
+    "name": "crop-requiem-grace-rim",
+    "changedInOverlap": 8865,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  },
+  {
+    "name": "crop-rift-fur",
+    "changedInOverlap": 41260,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  },
+  {
+    "name": "crop-starfield-quilt",
+    "changedInOverlap": 55950,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  },
+  {
+    "name": "crop-tlou-double",
+    "changedInOverlap": 112941,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  },
+  {
+    "name": "crop-tlou-joel",
+    "changedInOverlap": 9131,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  },
+  {
+    "name": "crop-witcher-market-square",
+    "changedInOverlap": 130056,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  },
+  {
+    "name": "crop-witcher-mountain-road",
+    "changedInOverlap": 67867,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  }
+]

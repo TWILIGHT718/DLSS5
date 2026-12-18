@@ -1,0 +1,103 @@
+{
+  "file": "witcher-market-square.jpg",
+  "size": "crop",
+  "x": 1280,
+  "y": 696,
+  "width": 1280,
+  "height": 768,
+  "tiles": 2,
+  "elapsed": 2.881899999976158,
+  "at": "2026-12-18T17:24:38.853Z",
+  "postMs": 1145.5233000000007,
+  "alpha": 0.8421521287671,
+  "inputSHA": "a3d6fd9bd75afd7b2464a56c870df7559ed1a01624be2522b107c0deb213c3c3",
+  "metrics": {
+    "Baseline": {
+      "ssim": 0.9554823373983955,
+      "deltaE76": 5.640109256741562,
+      "edgeError": 11.128243371488646,
+      "flatExcessPct": 0.18654267611179834,
+      "rms": 10.808755768045422,
+      "retainedPct": 100,
+      "sha256": "533070466f0f6df1923108fd52602438f5eaf92a8dc10910fddd6b83b3e50feb"
+    },
+    "A": {
+      "ssim": 0.9667790982675023,
+      "deltaE76": 5.304414546172422,
+      "edgeError": 9.828040723669393,
+      "flatExcessPct": 0.03977455780635359,
+      "rms": 10.064839198485133,
+      "retainedPct": 93.11746342016927,
+      "sha256": "2c3b1a4b1357922b07a6bee9cea5ba71b44c6e833d4d0d82a5faa71f91d55170"
+    },
+    "B": {
+      "ssim": 0.9618022767098477,
+      "deltaE76": 5.052909570466969,
+      "edgeError": 9.598055306787584,
+      "flatExcessPct": 0.11773269110680662,
+      "rms": 9.59030370233819,
+      "retainedPct": 88.72717552459261,
+      "sha256": "21b04aa24ce2dd5a3da601dc781150f780d0e8f8043d33a0fc2e13de9c58a896"
+    },
+    "AB": {
+      "ssim": 0.9717815199713741,
+      "deltaE76": 4.997083296643839,
+      "edgeError": 8.327314976414536,
+      "flatExcessPct": 0.016705314278668507,
+      "rms": 9.38439532109207,
+      "retainedPct": 86.82216087105718,
+      "sha256": "6d65d37674ed2f8429b3dd24fd66844243637301913fa60311cdd3242794c678"
+    },
+    "C": {
+      "ssim": 0.9592696477551667,
+      "deltaE76": 5.405868366644896,
+      "edgeError": 10.168595829787392,
+      "flatExcessPct": 0.15989372238154143,
+      "rms": 10.296483198502921,
+      "retainedPct": 95.26057780806775,
+      "sha256": "7538026745fac61996eb5d2fcc3d263369e48fb7d19f35ceda84d1284fe1c234"
+    },
+    "AC": {
+      "ssim": 0.9699003629713165,
+      "deltaE76": 5.151291276726431,
+      "edgeError": 8.845760671902562,
+      "flatExcessPct": 0.03539935644765469,
+      "rms": 9.713106122244943,
+      "retainedPct": 89.86331387892382,
+      "sha256": "704c61f8905b006754ed0278398d7b42c5ccd91bae2afe095f4a7cf888836950"
+    },
+    "BC": {
+      "ssim": 0.96488394030553,
+      "deltaE76": 4.849071594214456,
+      "edgeError": 8.823382774005095,
+      "flatExcessPct": 0.10778905165521822,
+      "rms": 9.16195178297904,
+      "retainedPct": 84.7641669364486,
+      "sha256": "2fc884c036afcc0d169414f6c8d9c9526e7bd3f9b2c99c8aa4fae5487bd7ba6a"
+    },
+    "ABC": {
+      "ssim": 0.9741983778088898,
+      "deltaE76": 4.864462565220362,
+      "edgeError": 7.549119611606345,
+      "flatExcessPct": 0.015909823122541435,
+      "rms": 9.102616679383125,
+      "retainedPct": 84.21521287671,
+      "sha256": "940a2c1f1e4befa275614118ee4a9955362e68b934113d64b3fd62b45be1239b"
+    },
+    "Fixed": {
+      "ssim": 0.9663058752691721,
+      "deltaE76": 4.761008155112823,
+      "edgeError": 9.382514748793222,
+      "flatExcessPct": 0.07358293194175414,
+      "rms": 9.106295469285886,
+      "retainedPct": 84.24924815312578,
+      "sha256": "3eae06f9a7f55bc4bd7011348537ff9e788456288957fa64b7d11af5e602f449"
+    }
+  },
+  "overlapCheck": {
+    "name": "crop-witcher-market-square",
+    "changedInOverlap": 130056,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  }
+}

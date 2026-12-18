@@ -1,0 +1,103 @@
+{
+  "file": "elden-crystal.jpg",
+  "size": "crop",
+  "x": 1280,
+  "y": 696,
+  "width": 1280,
+  "height": 768,
+  "tiles": 2,
+  "elapsed": 2.911600000023842,
+  "at": "2026-12-18T17:23:03.001Z",
+  "postMs": 530.0791999999992,
+  "alpha": 0.8481740569792013,
+  "inputSHA": "4f994642f01bdab5c386f9e9ff5b8dff168b35549e78cfc77bfd65b6a3bd23e3",
+  "metrics": {
+    "Baseline": {
+      "ssim": 0.9748784251232386,
+      "deltaE76": 4.110082499796934,
+      "edgeError": 9.755339398471511,
+      "flatExcessPct": 0.0012781226933879517,
+      "rms": 7.450098361077876,
+      "retainedPct": 100,
+      "sha256": "e02ee4b52ce1a3149d3f53976a3edfde3e4aa1e4f03a9b35a63d31c1f44e79b0"
+    },
+    "A": {
+      "ssim": 0.9816662458039583,
+      "deltaE76": 3.922895479631145,
+      "edgeError": 8.440264607089688,
+      "flatExcessPct": 0,
+      "rms": 6.984653859707763,
+      "retainedPct": 93.75250528500712,
+      "sha256": "4b4b962a6e3c57a393bee9b202bd062927d2249ec046c1da9b0a9153371e20c8"
+    },
+    "B": {
+      "ssim": 0.9773105881583759,
+      "deltaE76": 3.79497973506517,
+      "edgeError": 8.09573214516402,
+      "flatExcessPct": 0.0012781226933879517,
+      "rms": 6.2848309500359285,
+      "retainedPct": 84.35903320243739,
+      "sha256": "c9c40ccc09884289bcda7e3648c23e88b1a5e1a89bd6289a4b623207c1d78901"
+    },
+    "AB": {
+      "ssim": 0.9832157818165961,
+      "deltaE76": 3.777762999236226,
+      "edgeError": 6.973404490976468,
+      "flatExcessPct": 0,
+      "rms": 6.388197671106816,
+      "retainedPct": 85.74648765016542,
+      "sha256": "8b574930604120eabe24e573ca5f03a4e0f2a0db732d6d69fdc4e01365413143"
+    },
+    "C": {
+      "ssim": 0.9754631661494825,
+      "deltaE76": 4.047131753611693,
+      "edgeError": 9.451030563426798,
+      "flatExcessPct": 0.0012781226933879517,
+      "rms": 7.287678713213023,
+      "retainedPct": 97.81989928195588,
+      "sha256": "b5163a29fdf02e85327ccff74c5905cb926fe90fbe7ac82d8dbc51ec5375ac55"
+    },
+    "AC": {
+      "ssim": 0.9820499480336832,
+      "deltaE76": 3.896407150159983,
+      "edgeError": 8.149616235637957,
+      "flatExcessPct": 0,
+      "rms": 6.89799035825148,
+      "retainedPct": 92.58925216731613,
+      "sha256": "35eb8c4d2ae0d22a1a887bc4fa411d1ddcd81ac1f645bd1834c969572db459c7"
+    },
+    "BC": {
+      "ssim": 0.9777521776570571,
+      "deltaE76": 3.7429802601041997,
+      "edgeError": 7.852568127939016,
+      "flatExcessPct": 0.0012781226933879517,
+      "rms": 6.163443910615332,
+      "retainedPct": 82.729698480432,
+      "sha256": "1e62be34c10bc3a1fdcecfb6d8764bd9ffe7525730dcc2a3d52c8e44dbf98c4e"
+    },
+    "ABC": {
+      "ssim": 0.9835322375214669,
+      "deltaE76": 3.754402769209675,
+      "edgeError": 6.736155810839639,
+      "flatExcessPct": 0,
+      "rms": 6.31898015180952,
+      "retainedPct": 84.81740569792014,
+      "sha256": "c99f7cbe2c112592c3d3216b6fecab01d3fab28c378eb875588ca29819447a8e"
+    },
+    "Fixed": {
+      "ssim": 0.9809036332462827,
+      "deltaE76": 3.5079968041950464,
+      "edgeError": 8.285000960152484,
+      "flatExcessPct": 0.0003195306733469879,
+      "rms": 6.329195752389897,
+      "retainedPct": 84.95452604298492,
+      "sha256": "976218cb88cbc8f83c582709cbb5128feccb8f32db1a37437a22755f193e0747"
+    }
+  },
+  "overlapCheck": {
+    "name": "crop-elden-crystal",
+    "changedInOverlap": 50063,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  }
+}

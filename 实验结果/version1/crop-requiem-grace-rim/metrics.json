@@ -1,0 +1,103 @@
+{
+  "file": "requiem-grace-rim.jpg",
+  "size": "crop",
+  "x": 1280,
+  "y": 696,
+  "width": 1280,
+  "height": 768,
+  "tiles": 2,
+  "elapsed": 2.7793000000715256,
+  "at": "2026-12-18T17:24:07.627Z",
+  "postMs": 551.1555000000008,
+  "alpha": 0.9255765378499459,
+  "inputSHA": "aebc142779d717d789626b2760059dabb7c7ba7aaae6e33e5ee8fa36e132029c",
+  "metrics": {
+    "Baseline": {
+      "ssim": 0.9873338728966023,
+      "deltaE76": 1.3171221021956734,
+      "edgeError": 5.842204810919564,
+      "flatExcessPct": 0.00325914490329774,
+      "rms": 3.5415673814208444,
+      "retainedPct": 100,
+      "sha256": "26ca9b7c507e0c10ab7ddba86a74ab6ee6514ca15ca851824f6c3502bd5a6c09"
+    },
+    "A": {
+      "ssim": 0.9893504685144052,
+      "deltaE76": 1.239718430243918,
+      "edgeError": 4.979923664597632,
+      "flatExcessPct": 0.0022299412496247697,
+      "rms": 3.3127562097915013,
+      "retainedPct": 93.53926815483752,
+      "sha256": "9027ca81ad2ec3e0a16afc1ea1808c7ca79930be8db8ed43ed1cc5499f491862"
+    },
+    "B": {
+      "ssim": 0.9875704538549572,
+      "deltaE76": 1.3001129209566749,
+      "edgeError": 5.658192812839683,
+      "flatExcessPct": 0.0024014751919035978,
+      "rms": 3.475587800318918,
+      "retainedPct": 98.13699489530943,
+      "sha256": "579ab45d00793ad1c22823fbf8a4f22aabf100a51dc9d175dd28984dbda69001"
+    },
+    "AB": {
+      "ssim": 0.9894781427554594,
+      "deltaE76": 1.2345027953873555,
+      "edgeError": 4.820732326899813,
+      "flatExcessPct": 0.0005146018268364853,
+      "rms": 3.2834805579830646,
+      "retainedPct": 92.7126383422292,
+      "sha256": "c0739bc010c0f018f9a897d0e1aa82145d79a6e814e44cc62dad41a605236c4a"
+    },
+    "C": {
+      "ssim": 0.987471297109599,
+      "deltaE76": 1.3076777466490144,
+      "edgeError": 5.8203207192761415,
+      "flatExcessPct": 0.00325914490329774,
+      "rms": 3.5284800660632762,
+      "retainedPct": 99.6304654423286,
+      "sha256": "d7e5fe7332db1c551d15258ba3d01287a669a75b259534dabf8970ed134f31b8"
+    },
+    "AC": {
+      "ssim": 0.9894056133023278,
+      "deltaE76": 1.2376983486432163,
+      "edgeError": 4.96515630616681,
+      "flatExcessPct": 0.0022299412496247697,
+      "rms": 3.3070505161426613,
+      "retainedPct": 93.37816170014258,
+      "sha256": "090f7deba31b40db29ecbc8d764d93cace5a2ad20e19dad04df5b0e24ce7a4c7"
+    },
+    "BC": {
+      "ssim": 0.9876530950674384,
+      "deltaE76": 1.296479624385213,
+      "edgeError": 5.642312682601042,
+      "flatExcessPct": 0.0024014751919035978,
+      "rms": 3.466667996919817,
+      "retainedPct": 97.88513456234233,
+      "sha256": "f0bc3f6b7a3026117f950e7f5cfd1aad30522e82afaf0679ee6bfe3caab60f4b"
+    },
+    "ABC": {
+      "ssim": 0.9895309694139978,
+      "deltaE76": 1.2324739807230358,
+      "edgeError": 4.8064987502526595,
+      "flatExcessPct": 0.0005146018268364853,
+      "rms": 3.277991675457804,
+      "retainedPct": 92.55765378499459,
+      "sha256": "6bfb00c8bc9ea9150f9b7f328eca6b2f3a0047a1d92aef9b520d2cdab58b444b"
+    },
+    "Fixed": {
+      "ssim": 0.9878807682186468,
+      "deltaE76": 1.2851091048341439,
+      "edgeError": 5.475712915867494,
+      "flatExcessPct": 0.0030876109610189118,
+      "rms": 3.357331975256393,
+      "retainedPct": 94.79791328746263,
+      "sha256": "8c62e3502e13d92afe1bb6b50f6642148bdba44996712ca5d0980c65a4da0dd7"
+    }
+  },
+  "overlapCheck": {
+    "name": "crop-requiem-grace-rim",
+    "changedInOverlap": 8865,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "rift-fur.jpg",
+  "gallery": "rift-fur.jpg",
+  "width": 3840,
+  "height": 2160,
+  "mode": "native",
+  "mask": 7,
+  "count": 28,
+  "metrics": [
+    {
+      "ssim": 0.9854726807421295,
+      "deltaE76": 3.4568320354617423,
+      "edgeError": 9.914671673223216,
+      "flatExcessPct": 0.008099048935287904,
+      "rms": 7.7502752656918155,
+      "retainedPct": 100
+    },
+    {
+      "ssim": 0.9908019064749765,
+      "deltaE76": 3.0618379364885806,
+      "edgeError": 5.645761626900527,
+      "flatExcessPct": 0.00013903946670022153,
+      "rms": 6.514698958923479,
+      "retainedPct": 84.05764615564213
+    }
+  ],
+  "seconds": 45.689899999976156,
+  "sourceSHA256": "7dce9dc49da9e702c6b6cf0a853c6c08558650c350ee93e0e79e904017e8fcd6"
+}

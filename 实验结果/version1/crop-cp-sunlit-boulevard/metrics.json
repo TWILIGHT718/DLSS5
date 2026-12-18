@@ -1,0 +1,103 @@
+{
+  "file": "cp-sunlit-boulevard.jpg",
+  "size": "crop",
+  "x": 1280,
+  "y": 696,
+  "width": 1280,
+  "height": 768,
+  "tiles": 2,
+  "elapsed": 2.7751999999284744,
+  "at": "2026-12-18T17:22:56.683Z",
+  "postMs": 589.8573999999999,
+  "alpha": 0.8771813649627008,
+  "inputSHA": "6842d9e4f32761f16de7fb04038213ce7b7b6f3ebcff74a158766ca80ee5068f",
+  "metrics": {
+    "Baseline": {
+      "ssim": 0.9766818143480048,
+      "deltaE76": 4.439258625165704,
+      "edgeError": 8.838447270572841,
+      "flatExcessPct": 0.004300232690368912,
+      "rms": 9.63483386117496,
+      "retainedPct": 100,
+      "sha256": "774432a674bfa1f38cff9ddf7a6dea537caf07c208a88137d5aa96368ec7e765"
+    },
+    "A": {
+      "ssim": 0.981786992847061,
+      "deltaE76": 4.195560288440939,
+      "edgeError": 7.669914152048526,
+      "flatExcessPct": 0.00047780363226321244,
+      "rms": 8.985398115054464,
+      "retainedPct": 93.25950239020212,
+      "sha256": "10f92cd5f65687fa683a4054028ef7e3b57aafb70599d6eb862a41b2ec49da83"
+    },
+    "B": {
+      "ssim": 0.9797558260641033,
+      "deltaE76": 4.233793992451843,
+      "edgeError": 7.9251876710606695,
+      "flatExcessPct": 0.0016723127129212435,
+      "rms": 8.98335346698569,
+      "retainedPct": 93.23828097530037,
+      "sha256": "cb13a211f579d8a833733ed14d9451d1094794f574b61a76ce0b2c09856ef96a"
+    },
+    "AB": {
+      "ssim": 0.9840401522115262,
+      "deltaE76": 4.08193305469083,
+      "edgeError": 6.818915419339975,
+      "flatExcessPct": 0,
+      "rms": 8.592583096280947,
+      "retainedPct": 89.18247289043642,
+      "sha256": "afa8268a6f71de17685cb620bed5c1b491de86eae6f6eb30d97c9bdcd389366b"
+    },
+    "C": {
+      "ssim": 0.9777783778600869,
+      "deltaE76": 4.32434123485687,
+      "edgeError": 8.533586883551127,
+      "flatExcessPct": 0.004061330874237306,
+      "rms": 9.346980662166523,
+      "retainedPct": 97.01236987418761,
+      "sha256": "61635bcd18ada7d3f4d4e6e108434ce31b894420448e4d06a0e55a76de3c6ff5"
+    },
+    "AC": {
+      "ssim": 0.9826087218405406,
+      "deltaE76": 4.142911353226379,
+      "edgeError": 7.354084296850035,
+      "flatExcessPct": 0.0007167054483948187,
+      "rms": 8.830924860980424,
+      "retainedPct": 91.65622353454364,
+      "sha256": "0382718212d39cac9fff5dba627796211d839e76085f3274056307f38c10ce3c"
+    },
+    "BC": {
+      "ssim": 0.9807143641002268,
+      "deltaE76": 4.124556612402642,
+      "edgeError": 7.659891892115027,
+      "flatExcessPct": 0.001194509080658031,
+      "rms": 8.711023390365048,
+      "retainedPct": 90.41176543238024,
+      "sha256": "e315678446b5e75e1008375fff993625c4b6c2ec0e77a089aceb124ac7f07156"
+    },
+    "ABC": {
+      "ssim": 0.9847466858533108,
+      "deltaE76": 4.031675124350992,
+      "edgeError": 6.541758084253795,
+      "flatExcessPct": 0.00047780363226321244,
+      "rms": 8.451496717534301,
+      "retainedPct": 87.71813649627008,
+      "sha256": "c183ccefa709bf5ec7dfd752adc46d3f895fff1a4d3d00ed75554f5a08c16196"
+    },
+    "Fixed": {
+      "ssim": 0.9813764083589717,
+      "deltaE76": 3.931854399003737,
+      "edgeError": 7.77583730159827,
+      "flatExcessPct": 0.002389018161316062,
+      "rms": 8.487872259347093,
+      "retainedPct": 88.09567846883459,
+      "sha256": "6c11abe72c3d5fcb14495a0da8b01e925ba9ed8e0eeeb0654d02b5bb7dbd96f1"
+    }
+  },
+  "overlapCheck": {
+    "name": "crop-cp-sunlit-boulevard",
+    "changedInOverlap": 113269,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  }
+}

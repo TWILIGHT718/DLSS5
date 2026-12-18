@@ -1,0 +1,103 @@
+{
+  "file": "witcher-mountain-road.jpg",
+  "size": "crop",
+  "x": 1280,
+  "y": 696,
+  "width": 1280,
+  "height": 768,
+  "tiles": 2,
+  "elapsed": 2.833,
+  "at": "2026-12-18T17:24:45.110Z",
+  "postMs": 1408.217500000006,
+  "alpha": 0.8185096186170018,
+  "inputSHA": "dcdf1749812412bedac5d7cb5801628af4d5286ccb5e6dcca5a0eb81944ac214",
+  "metrics": {
+    "Baseline": {
+      "ssim": 0.9645139911474447,
+      "deltaE76": 5.731975844206229,
+      "edgeError": 14.169831423805872,
+      "flatExcessPct": 0.035655757376284805,
+      "rms": 14.917047318870887,
+      "retainedPct": 100,
+      "sha256": "fd9d11aa58736ffdfe16c97f61610679ca4459de73fcac436008aed48e84c659"
+    },
+    "A": {
+      "ssim": 0.9707218977075088,
+      "deltaE76": 5.417229683320102,
+      "edgeError": 12.728073982255683,
+      "flatExcessPct": 0.012342377553329356,
+      "rms": 14.042395906161216,
+      "retainedPct": 94.1365647368887,
+      "sha256": "db1f2f6420189f74d74a5af37272c5e242d2671972bfdb377da9f27b6b905d6a"
+    },
+    "B": {
+      "ssim": 0.9753336879380949,
+      "deltaE76": 4.6504192869067635,
+      "edgeError": 11.011915712740434,
+      "flatExcessPct": 0.013370909016106802,
+      "rms": 11.470396792484554,
+      "retainedPct": 76.89455256989007,
+      "sha256": "5002dcbde624e841b32a52be8c9ebdc0b381a458cc524e2a8e1d02bf06ee33c4"
+    },
+    "AB": {
+      "ssim": 0.9794372041309845,
+      "deltaE76": 4.920513208173049,
+      "edgeError": 9.571555080954894,
+      "flatExcessPct": 0.004456969672035601,
+      "rms": 12.349300901160188,
+      "retainedPct": 82.78649679911949,
+      "sha256": "8d8215ea024c99568be27acc4c890a728c4742f5811cafb39d72a31d9b20770b"
+    },
+    "C": {
+      "ssim": 0.9656366262874155,
+      "deltaE76": 5.627665180407539,
+      "edgeError": 13.763867489099272,
+      "flatExcessPct": 0.03462722591350736,
+      "rms": 14.555167753248167,
+      "retainedPct": 97.57405364555677,
+      "sha256": "285a83d1df8ac405bb833347ef514f1c0391f4f85808db098033ce9baeca1c2e"
+    },
+    "AC": {
+      "ssim": 0.9715715965742503,
+      "deltaE76": 5.366930663681076,
+      "edgeError": 12.355278816533742,
+      "flatExcessPct": 0.010971002269626095,
+      "rms": 13.848752246139599,
+      "retainedPct": 92.83842807564311,
+      "sha256": "e0ee8e52f850e40b186d2f8790f71fffee69ac73b4a4c8eabd69922e46d41a62"
+    },
+    "BC": {
+      "ssim": 0.9759889438041177,
+      "deltaE76": 4.580381004524108,
+      "edgeError": 10.72445945189395,
+      "flatExcessPct": 0.012685221374255172,
+      "rms": 11.257412530725512,
+      "retainedPct": 75.46676155196118,
+      "sha256": "166d1d08c5a1c39f137bc94f9d758fbbe720592fbdb5ad3e885e37003ab2acd9"
+    },
+    "ABC": {
+      "ssim": 0.97994443131901,
+      "deltaE76": 4.880288043271899,
+      "edgeError": 9.309292941612915,
+      "flatExcessPct": 0.004114125851109786,
+      "rms": 12.209746711860781,
+      "retainedPct": 81.85096186170017,
+      "sha256": "76f9dd30dbb840be9dbf9dc5ca7588b6d35366733344147fe470eac05a8998ff"
+    },
+    "Fixed": {
+      "ssim": 0.9746610778867637,
+      "deltaE76": 4.703170879709327,
+      "edgeError": 11.603396835125375,
+      "flatExcessPct": 0.01508512812073588,
+      "rms": 12.203588695131058,
+      "retainedPct": 81.80968012143292,
+      "sha256": "cb80f59e3b85246a8c5402d09ceca559f7579957ca54632f71d9efbb9c5f9dd0"
+    }
+  },
+  "overlapCheck": {
+    "name": "crop-witcher-mountain-road",
+    "changedInOverlap": 67867,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  }
+}

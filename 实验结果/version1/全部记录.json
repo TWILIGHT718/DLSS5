@@ -1,0 +1,2250 @@
+[
+  {
+    "file": "cp-neon-gate.jpg",
+    "size": "4k",
+    "x": 0,
+    "y": 0,
+    "width": 3840,
+    "height": 2160,
+    "tiles": 28,
+    "elapsed": 42.700100000023845,
+    "at": "2026-12-18T17:29:26.475Z",
+    "postMs": 11127.0813,
+    "alpha": 0.8687249047325215,
+    "inputSHA": "88bcc0fc6ef19539413a1e35a3582e312cb9d84632355190a66ffe8474d1ee06",
+    "metrics": {
+      "Baseline": {
+        "ssim": 0.9854488484220547,
+        "deltaE76": 3.3243382526341514,
+        "edgeError": 5.200706045797681,
+        "flatExcessPct": 0.0007644871087191159,
+        "rms": 6.83693195221084,
+        "retainedPct": 100,
+        "sha256": "2e77975ae91a463949723149112cb6fbd256353ece4b573fa5729dafe30ba3b1"
+      },
+      "A": {
+        "ssim": 0.98857708362776,
+        "deltaE76": 3.1693988432515847,
+        "edgeError": 3.9817448632401713,
+        "flatExcessPct": 6.24071109158462e-05,
+        "rms": 6.466185060608776,
+        "retainedPct": 94.57729147820206,
+        "sha256": "3dae1dfa442d390387d004cba365be5b9db3fc4d91664f03b8d92ae59916d35e"
+      },
+      "B": {
+        "ssim": 0.9868072310654733,
+        "deltaE76": 3.146110164563648,
+        "edgeError": 4.601918636920653,
+        "flatExcessPct": 0.00023402666593442324,
+        "rms": 6.239539062503965,
+        "retainedPct": 91.26226655636529,
+        "sha256": "4691b093253e28bd3373a0dca783be6772c50878aebcf6e02ee54a16e2447ce3"
+      },
+      "AB": {
+        "ssim": 0.989320708089176,
+        "deltaE76": 3.0852535553491096,
+        "edgeError": 3.5179257952652367,
+        "flatExcessPct": 1.560177772896155e-05,
+        "rms": 6.164858532517323,
+        "retainedPct": 90.16995599208516,
+        "sha256": "c8b2ccc5a7aa4fb88b7b414438a89eacfa4527522614c930204d8a711fbc8ea3"
+      },
+      "C": {
+        "ssim": 0.9870020526359145,
+        "deltaE76": 3.120969235313884,
+        "edgeError": 4.563121690918712,
+        "flatExcessPct": 0.0007332835532611928,
+        "rms": 6.302726573514114,
+        "retainedPct": 92.18647512611295,
+        "sha256": "a4261cbaaba75e4a5ed8debb0ea31fc98d69cdcfdda6c4532db875a8153f853e"
+      },
+      "AC": {
+        "ssim": 0.9893752201690286,
+        "deltaE76": 3.080809186089499,
+        "edgeError": 3.485756033626016,
+        "flatExcessPct": 4.680533318688465e-05,
+        "rms": 6.209618178294313,
+        "retainedPct": 90.82463042924284,
+        "sha256": "c2d538411b9d3790c60a056baffe8470b66707fe86f71d6f03217e49ecf63499"
+      },
+      "BC": {
+        "ssim": 0.9880834198498304,
+        "deltaE76": 2.966182118302785,
+        "edgeError": 4.05858846713601,
+        "flatExcessPct": 0.00017161955501857705,
+        "rms": 5.796393617772858,
+        "retainedPct": 84.78062467622621,
+        "sha256": "67f37685ebf92136ad6ab5007d43a47e5ff68712c1dffb2d93ad05f947689485"
+      },
+      "ABC": {
+        "ssim": 0.9900135683466592,
+        "deltaE76": 3.0033222497827508,
+        "edgeError": 3.083891777136298,
+        "flatExcessPct": 1.560177772896155e-05,
+        "rms": 5.9394130588470935,
+        "retainedPct": 86.87249047325216,
+        "sha256": "455ce4069c83a776b82dd89b1805ae68b2f8307e49ddd3b45e33a543ffb5d81c"
+      },
+      "Fixed": {
+        "ssim": 0.9885874756489543,
+        "deltaE76": 2.9113112302654014,
+        "edgeError": 4.530991042305719,
+        "flatExcessPct": 0.0002964337768502694,
+        "rms": 5.9478572081956,
+        "retainedPct": 86.99599834794697,
+        "sha256": "c61cdddbbb0387a601310a3193bbea40c205a6d178d448c1412badca324394ec"
+      }
+    }
+  },
+  {
+    "file": "forza-paint.jpg",
+    "size": "4k",
+    "x": 0,
+    "y": 0,
+    "width": 3840,
+    "height": 2160,
+    "tiles": 28,
+    "elapsed": 42.378199999928476,
+    "at": "2026-12-18T17:28:15.866Z",
+    "postMs": 7332.7981,
+    "alpha": 0.8586403777114497,
+    "inputSHA": "e0930a7a1b0964a81eb01f2891cde0ac1daa2eba10d02189ca5b1d1e504cd5d3",
+    "metrics": {
+      "Baseline": {
+        "ssim": 0.9879828876222561,
+        "deltaE76": 2.087466511437603,
+        "edgeError": 9.74384902976635,
+        "flatExcessPct": 0.0007789282424279034,
+        "rms": 5.842486865862668,
+        "retainedPct": 100,
+        "sha256": "6a9ebe8a550a4a09eb386c071291b860c9218fba7d514d2f88b290ffdbc52757"
+      },
+      "A": {
+        "ssim": 0.9899183699242359,
+        "deltaE76": 1.9843373284404593,
+        "edgeError": 8.231468315633402,
+        "flatExcessPct": 0.0001430684526908394,
+        "rms": 5.464033684256326,
+        "retainedPct": 93.522395680209,
+        "sha256": "980b2b39317bf22b0eeb7c809b183f141adc36aa4d5761797f46bc5fbbddc1b8"
+      },
+      "B": {
+        "ssim": 0.9886751265326285,
+        "deltaE76": 2.0363246723974044,
+        "edgeError": 8.802023981613138,
+        "flatExcessPct": 0.00031792989486853203,
+        "rms": 5.498612569198678,
+        "retainedPct": 94.11424784412905,
+        "sha256": "3d13024d45e623d416819b0b68c4afa267ffeaa54fdf8bd15daad03376a4a0fa"
+      },
+      "AB": {
+        "ssim": 0.9903432130992748,
+        "deltaE76": 1.9571980467195795,
+        "edgeError": 7.399560704009538,
+        "flatExcessPct": 1.58964947434266e-05,
+        "rms": 5.271965393330536,
+        "retainedPct": 90.23495498354207,
+        "sha256": "3418b2ad1cefe5798fc8799c9f4e54cf37f8bb3e3095d28a552417467a6df0dc"
+      },
+      "C": {
+        "ssim": 0.9889735047193768,
+        "deltaE76": 1.9815022278133425,
+        "edgeError": 8.6848604617003,
+        "flatExcessPct": 0.0005245843265330778,
+        "rms": 5.328586317568265,
+        "retainedPct": 91.20407867243834,
+        "sha256": "d8f20d5906ea76b46dc09b7d71cb5375972a787109edcf71a2f8989e57d9ab72"
+      },
+      "AC": {
+        "ssim": 0.99047524263656,
+        "deltaE76": 1.934187174843031,
+        "edgeError": 7.254189344168917,
+        "flatExcessPct": 0.0001112754632039862,
+        "rms": 5.182236676921476,
+        "retainedPct": 88.69915835328621,
+        "sha256": "d3129a74148fd89dbb8ea43d053730b9f198ba1ba876f6540c712df900f1cbef"
+      },
+      "BC": {
+        "ssim": 0.989537231162937,
+        "deltaE76": 1.9392262208540851,
+        "edgeError": 7.862414453901521,
+        "flatExcessPct": 0.0002225509264079724,
+        "rms": 5.04466966302714,
+        "retainedPct": 86.34456146581809,
+        "sha256": "8d151b149c6311c0b269ee6d9eef84ae459e799a883a86ae6fd8f45151cc7c80"
+      },
+      "ABC": {
+        "ssim": 0.9908301146386529,
+        "deltaE76": 1.9097506113203182,
+        "edgeError": 6.526317982126139,
+        "flatExcessPct": 1.58964947434266e-05,
+        "rms": 5.016595129278506,
+        "retainedPct": 85.86403777114498,
+        "sha256": "46b0daf7b713984642b20bc828501c1fb33d7ef80b469441dce52f68b95cf44c"
+      },
+      "Fixed": {
+        "ssim": 0.9904658763963409,
+        "deltaE76": 1.853574502045196,
+        "edgeError": 8.367227307046429,
+        "flatExcessPct": 0.00027024041063825223,
+        "rms": 5.034398465005485,
+        "retainedPct": 86.1687596496143,
+        "sha256": "d439388f8df8803a4e10d1bc62cbde84760a646eac59d4d6d1c9d699a704d5ee"
+      }
+    }
+  },
+  {
+    "file": "requiem-grace-rain.jpg",
+    "size": "4k",
+    "x": 0,
+    "y": 0,
+    "width": 3840,
+    "height": 2160,
+    "tiles": 28,
+    "elapsed": 63.454,
+    "at": "2026-12-18T17:27:06.748Z",
+    "postMs": 5854.991500000004,
+    "alpha": 0.9015815197731931,
+    "inputSHA": "727c8b4907c30e03ae4a04253844b005c4d50fb88765f67f38fbe33873b717e7",
+    "metrics": {
+      "Baseline": {
+        "ssim": 0.9717258020277169,
+        "deltaE76": 2.257353849050183,
+        "edgeError": 8.421008189729184,
+        "flatExcessPct": 0.0029411769764666282,
+        "rms": 6.1655494164072655,
+        "retainedPct": 100,
+        "sha256": "a548c1126d417d640e732f950a3c4c2996647f1ae5965797292fdab79eec0abe"
+      },
+      "A": {
+        "ssim": 0.9776244307531137,
+        "deltaE76": 2.14195553983378,
+        "edgeError": 6.933384925361718,
+        "flatExcessPct": 0.0003611971725485333,
+        "rms": 5.797424057916112,
+        "retainedPct": 94.02931784941131,
+        "sha256": "1fd03fe94750e282f52c677a27cab8a0e10d147eff9e0483dbe99f257cfff6c6"
+      },
+      "B": {
+        "ssim": 0.9725636281327819,
+        "deltaE76": 2.2196695963225865,
+        "edgeError": 7.9529208398320215,
+        "flatExcessPct": 0.002442380881042463,
+        "rms": 5.986011152974403,
+        "retainedPct": 97.08804112484948,
+        "sha256": "8eecf26af9229141d901d879bfaa32661b0f9621b09c154815f8128b3ed63f74"
+      },
+      "AB": {
+        "ssim": 0.9780817566249137,
+        "deltaE76": 2.124674286184253,
+        "edgeError": 6.5368550321225385,
+        "flatExcessPct": 0.0002751978457512635,
+        "rms": 5.707155644854191,
+        "retainedPct": 92.56524049043813,
+        "sha256": "715608990e519edc57c5e493c8fa86475f792c68be6fad1455b6ec1155e7c12e"
+      },
+      "C": {
+        "ssim": 0.9737573800996708,
+        "deltaE76": 2.15903393497421,
+        "edgeError": 7.801556356365699,
+        "flatExcessPct": 0.0020983835738533838,
+        "rms": 5.864775919611564,
+        "retainedPct": 95.12170811582,
+        "sha256": "8513025acc6c7943d39daa2a9aeb37f5abf1ff96a72e60a40e09abb4b98373be"
+      },
+      "AC": {
+        "ssim": 0.9787208984126959,
+        "deltaE76": 2.098115390845599,
+        "edgeError": 6.407800134481478,
+        "flatExcessPct": 0.0003095975764701714,
+        "rms": 5.644054236709296,
+        "retainedPct": 91.54178898785226,
+        "sha256": "fba3707c633db59beb448977d6e6fba71cfdbd09de479ff46a877b4ce0362bc7"
+      },
+      "BC": {
+        "ssim": 0.9744808959252498,
+        "deltaE76": 2.125899927503066,
+        "edgeError": 7.370618727905136,
+        "flatExcessPct": 0.0017371864013048506,
+        "rms": 5.697158002960738,
+        "retainedPct": 92.40308718960094,
+        "sha256": "8e7d7acb6ccd67fa25c4dab08b8bacf112f8b0de71e4fa9cef43830b78de16d9"
+      },
+      "ABC": {
+        "ssim": 0.9791397832476259,
+        "deltaE76": 2.081603270502177,
+        "edgeError": 6.041932137554846,
+        "flatExcessPct": 0.00022359824967290156,
+        "rms": 5.558745413081187,
+        "retainedPct": 90.1581519773193,
+        "sha256": "b56dfde8833e0aafe528fbcd4e9f072abaef8cf36945cbc1c9746610d6768ab0"
+      },
+      "Fixed": {
+        "ssim": 0.975309938216118,
+        "deltaE76": 2.1027867995271823,
+        "edgeError": 7.615325415221599,
+        "flatExcessPct": 0.0016339872091481267,
+        "rms": 5.612059113141132,
+        "retainedPct": 91.02285512799185,
+        "sha256": "95631c63a8368db8992fcbcfea9a02204c7e6774bcce7a3a6b2e640c9dd40024"
+      }
+    }
+  },
+  {
+    "file": "cp-neon-gate.jpg",
+    "size": "crop",
+    "x": 1280,
+    "y": 696,
+    "width": 1280,
+    "height": 768,
+    "tiles": 2,
+    "elapsed": 44.54269999992847,
+    "at": "2026-12-18T17:22:49.999Z",
+    "postMs": 605.8851999999999,
+    "alpha": 0.9263662656122406,
+    "inputSHA": "84543626823259e701e5bdb17bbf2419e260f49d3a0c5acfb56f1443486d3933",
+    "metrics": {
+      "Baseline": {
+        "ssim": 0.9839737686381844,
+        "deltaE76": 4.7133317276256035,
+        "edgeError": 5.44327243133869,
+        "flatExcessPct": 0.002369396870026735,
+        "rms": 9.073901098884853,
+        "retainedPct": 100,
+        "sha256": "c5d9d84cfe01a20ac2437843f246e9867add0cb0d8942a4291000617f58c1de6"
+      },
+      "A": {
+        "ssim": 0.9871080798912649,
+        "deltaE76": 4.550091104195825,
+        "edgeError": 4.124452658088826,
+        "flatExcessPct": 0.0003948994783377891,
+        "rms": 8.728290649255305,
+        "retainedPct": 96.19115917329073,
+        "sha256": "0dd4b72a8748c5bc25f247293dbc6354eb0e6a723e0d338e192ce537fa97b0e1"
+      },
+      "B": {
+        "ssim": 0.9856309434953123,
+        "deltaE76": 4.512308670703789,
+        "edgeError": 4.937004638015151,
+        "flatExcessPct": 0.0003948994783377891,
+        "rms": 8.558659616581833,
+        "retainedPct": 94.32172031976035,
+        "sha256": "8e705bff301d4afc92b066c9a3af39fac99e05a0dab0b9036af482338fbeccdf"
+      },
+      "AB": {
+        "ssim": 0.988085040378786,
+        "deltaE76": 4.4602497419830724,
+        "edgeError": 3.733233452719899,
+        "flatExcessPct": 0,
+        "rms": 8.468490059817581,
+        "retainedPct": 93.3279960573774,
+        "sha256": "3929534d0407fb021cde6f892babe860671169f92ecc4551cfb0e86d13493fed"
+      },
+      "C": {
+        "ssim": 0.9845546112865036,
+        "deltaE76": 4.659929915546297,
+        "edgeError": 4.989159116180506,
+        "flatExcessPct": 0.002369396870026735,
+        "rms": 8.89720531309439,
+        "retainedPct": 98.05270319937497,
+        "sha256": "020b6b1f0c42fa8dc9896313e60873fad8c781ac6d445c504b077ee4de3eaf03"
+      },
+      "AC": {
+        "ssim": 0.9874035244592491,
+        "deltaE76": 4.528053208183867,
+        "edgeError": 3.727646521968743,
+        "flatExcessPct": 0.0003948994783377891,
+        "rms": 8.639928035514872,
+        "retainedPct": 95.217348540163,
+        "sha256": "1154bfbb490aaf4b62c90f42bf3c8e36fc27dd39397936e27e5a44904e741ed0"
+      },
+      "BC": {
+        "ssim": 0.9859665150230875,
+        "deltaE76": 4.47224271035651,
+        "edgeError": 4.551491125990287,
+        "flatExcessPct": 0.0003948994783377891,
+        "rms": 8.455833809889146,
+        "retainedPct": 93.18851635850798,
+        "sha256": "40e5d12a6a2cfdcb69dce060b59051e35565ef5e3403f2a2ccec6c4069531b16"
+      },
+      "ABC": {
+        "ssim": 0.9882704644198383,
+        "deltaE76": 4.441804834982078,
+        "edgeError": 3.3948633309177927,
+        "flatExcessPct": 0,
+        "rms": 8.405755875508769,
+        "retainedPct": 92.63662656122406,
+        "sha256": "0c97d15fca0754dc5b2d0daf78e273a2180716c23b95806ef8f673ac5b2d4b47"
+      },
+      "Fixed": {
+        "ssim": 0.985909373342274,
+        "deltaE76": 4.343093921975017,
+        "edgeError": 5.016933014132367,
+        "flatExcessPct": 0.0015795979133511565,
+        "rms": 8.374666030829509,
+        "retainedPct": 92.29399725173026,
+        "sha256": "fa6d8363199460d21d10675c1743620ea2dec759dd4fe6ad09fa242b227afe3e"
+      }
+    },
+    "overlapCheck": {
+      "name": "crop-cp-neon-gate",
+      "changedInOverlap": 33258,
+      "overlapPixels": 196608,
+      "changedOutside": 0
+    }
+  },
+  {
+    "file": "cp-sunlit-boulevard.jpg",
+    "size": "crop",
+    "x": 1280,
+    "y": 696,
+    "width": 1280,
+    "height": 768,
+    "tiles": 2,
+    "elapsed": 2.7751999999284744,
+    "at": "2026-12-18T17:22:56.683Z",
+    "postMs": 589.8573999999999,
+    "alpha": 0.8771813649627008,
+    "inputSHA": "6842d9e4f32761f16de7fb04038213ce7b7b6f3ebcff74a158766ca80ee5068f",
+    "metrics": {
+      "Baseline": {
+        "ssim": 0.9766818143480048,
+        "deltaE76": 4.439258625165704,
+        "edgeError": 8.838447270572841,
+        "flatExcessPct": 0.004300232690368912,
+        "rms": 9.63483386117496,
+        "retainedPct": 100,
+        "sha256": "774432a674bfa1f38cff9ddf7a6dea537caf07c208a88137d5aa96368ec7e765"
+      },
+      "A": {
+        "ssim": 0.981786992847061,
+        "deltaE76": 4.195560288440939,
+        "edgeError": 7.669914152048526,
+        "flatExcessPct": 0.00047780363226321244,
+        "rms": 8.985398115054464,
+        "retainedPct": 93.25950239020212,
+        "sha256": "10f92cd5f65687fa683a4054028ef7e3b57aafb70599d6eb862a41b2ec49da83"
+      },
+      "B": {
+        "ssim": 0.9797558260641033,
+        "deltaE76": 4.233793992451843,
+        "edgeError": 7.9251876710606695,
+        "flatExcessPct": 0.0016723127129212435,
+        "rms": 8.98335346698569,
+        "retainedPct": 93.23828097530037,
+        "sha256": "cb13a211f579d8a833733ed14d9451d1094794f574b61a76ce0b2c09856ef96a"
+      },
+      "AB": {
+        "ssim": 0.9840401522115262,
+        "deltaE76": 4.08193305469083,
+        "edgeError": 6.818915419339975,
+        "flatExcessPct": 0,
+        "rms": 8.592583096280947,
+        "retainedPct": 89.18247289043642,
+        "sha256": "afa8268a6f71de17685cb620bed5c1b491de86eae6f6eb30d97c9bdcd389366b"
+      },
+      "C": {
+        "ssim": 0.9777783778600869,
+        "deltaE76": 4.32434123485687,
+        "edgeError": 8.533586883551127,
+        "flatExcessPct": 0.004061330874237306,
+        "rms": 9.346980662166523,
+        "retainedPct": 97.01236987418761,
+        "sha256": "61635bcd18ada7d3f4d4e6e108434ce31b894420448e4d06a0e55a76de3c6ff5"
+      },
+      "AC": {
+        "ssim": 0.9826087218405406,
+        "deltaE76": 4.142911353226379,
+        "edgeError": 7.354084296850035,
+        "flatExcessPct": 0.0007167054483948187,
+        "rms": 8.830924860980424,
+        "retainedPct": 91.65622353454364,
+        "sha256": "0382718212d39cac9fff5dba627796211d839e76085f3274056307f38c10ce3c"
+      },
+      "BC": {
+        "ssim": 0.9807143641002268,
+        "deltaE76": 4.124556612402642,
+        "edgeError": 7.659891892115027,
+        "flatExcessPct": 0.001194509080658031,
+        "rms": 8.711023390365048,
+        "retainedPct": 90.41176543238024,
+        "sha256": "e315678446b5e75e1008375fff993625c4b6c2ec0e77a089aceb124ac7f07156"
+      },
+      "ABC": {
+        "ssim": 0.9847466858533108,
+        "deltaE76": 4.031675124350992,
+        "edgeError": 6.541758084253795,
+        "flatExcessPct": 0.00047780363226321244,
+        "rms": 8.451496717534301,
+        "retainedPct": 87.71813649627008,
+        "sha256": "c183ccefa709bf5ec7dfd752adc46d3f895fff1a4d3d00ed75554f5a08c16196"
+      },
+      "Fixed": {
+        "ssim": 0.9813764083589717,
+        "deltaE76": 3.931854399003737,
+        "edgeError": 7.77583730159827,
+        "flatExcessPct": 0.002389018161316062,
+        "rms": 8.487872259347093,
+        "retainedPct": 88.09567846883459,
+        "sha256": "6c11abe72c3d5fcb14495a0da8b01e925ba9ed8e0eeeb0654d02b5bb7dbd96f1"
+      }
+    },
+    "overlapCheck": {
+      "name": "crop-cp-sunlit-boulevard",
+      "changedInOverlap": 113269,
+      "overlapPixels": 196608,
+      "changedOutside": 0
+    }
+  },
+  {
+    "file": "elden-crystal.jpg",
+    "size": "crop",
+    "x": 1280,
+    "y": 696,
+    "width": 1280,
+    "height": 768,
+    "tiles": 2,
+    "elapsed": 2.911600000023842,
+    "at": "2026-12-18T17:23:03.001Z",
+    "postMs": 530.0791999999992,
+    "alpha": 0.8481740569792013,
+    "inputSHA": "4f994642f01bdab5c386f9e9ff5b8dff168b35549e78cfc77bfd65b6a3bd23e3",
+    "metrics": {
+      "Baseline": {
+        "ssim": 0.9748784251232386,
+        "deltaE76": 4.110082499796934,
+        "edgeError": 9.755339398471511,
+        "flatExcessPct": 0.0012781226933879517,
+        "rms": 7.450098361077876,
+        "retainedPct": 100,
+        "sha256": "e02ee4b52ce1a3149d3f53976a3edfde3e4aa1e4f03a9b35a63d31c1f44e79b0"
+      },
+      "A": {
+        "ssim": 0.9816662458039583,
+        "deltaE76": 3.922895479631145,
+        "edgeError": 8.440264607089688,
+        "flatExcessPct": 0,
+        "rms": 6.984653859707763,
+        "retainedPct": 93.75250528500712,
+        "sha256": "4b4b962a6e3c57a393bee9b202bd062927d2249ec046c1da9b0a9153371e20c8"
+      },
+      "B": {
+        "ssim": 0.9773105881583759,
+        "deltaE76": 3.79497973506517,
+        "edgeError": 8.09573214516402,
+        "flatExcessPct": 0.0012781226933879517,
+        "rms": 6.2848309500359285,
+        "retainedPct": 84.35903320243739,
+        "sha256": "c9c40ccc09884289bcda7e3648c23e88b1a5e1a89bd6289a4b623207c1d78901"
+      },
+      "AB": {
+        "ssim": 0.9832157818165961,
+        "deltaE76": 3.777762999236226,
+        "edgeError": 6.973404490976468,
+        "flatExcessPct": 0,
+        "rms": 6.388197671106816,
+        "retainedPct": 85.74648765016542,
+        "sha256": "8b574930604120eabe24e573ca5f03a4e0f2a0db732d6d69fdc4e01365413143"
+      },
+      "C": {
+        "ssim": 0.9754631661494825,
+        "deltaE76": 4.047131753611693,
+        "edgeError": 9.451030563426798,
+        "flatExcessPct": 0.0012781226933879517,
+        "rms": 7.287678713213023,
+        "retainedPct": 97.81989928195588,
+        "sha256": "b5163a29fdf02e85327ccff74c5905cb926fe90fbe7ac82d8dbc51ec5375ac55"
+      },
+      "AC": {
+        "ssim": 0.9820499480336832,
+        "deltaE76": 3.896407150159983,
+        "edgeError": 8.149616235637957,
+        "flatExcessPct": 0,
+        "rms": 6.89799035825148,
+        "retainedPct": 92.58925216731613,
+        "sha256": "35eb8c4d2ae0d22a1a887bc4fa411d1ddcd81ac1f645bd1834c969572db459c7"
+      },
+      "BC": {
+        "ssim": 0.9777521776570571,
+        "deltaE76": 3.7429802601041997,
+        "edgeError": 7.852568127939016,
+        "flatExcessPct": 0.0012781226933879517,
+        "rms": 6.163443910615332,
+        "retainedPct": 82.729698480432,
+        "sha256": "1e62be34c10bc3a1fdcecfb6d8764bd9ffe7525730dcc2a3d52c8e44dbf98c4e"
+      },
+      "ABC": {
+        "ssim": 0.9835322375214669,
+        "deltaE76": 3.754402769209675,
+        "edgeError": 6.736155810839639,
+        "flatExcessPct": 0,
+        "rms": 6.31898015180952,
+        "retainedPct": 84.81740569792014,
+        "sha256": "c99f7cbe2c112592c3d3216b6fecab01d3fab28c378eb875588ca29819447a8e"
+      },
+      "Fixed": {
+        "ssim": 0.9809036332462827,
+        "deltaE76": 3.5079968041950464,
+        "edgeError": 8.285000960152484,
+        "flatExcessPct": 0.0003195306733469879,
+        "rms": 6.329195752389897,
+        "retainedPct": 84.95452604298492,
+        "sha256": "976218cb88cbc8f83c582709cbb5128feccb8f32db1a37437a22755f193e0747"
+      }
+    },
+    "overlapCheck": {
+      "name": "crop-elden-crystal",
+      "changedInOverlap": 50063,
+      "overlapPixels": 196608,
+      "changedOutside": 0
+    }
+  },
+  {
+    "file": "elden-dancing-lion.jpg",
+    "size": "crop",
+    "x": 1280,
+    "y": 696,
+    "width": 1280,
+    "height": 768,
+    "tiles": 2,
+    "elapsed": 2.893,
+    "at": "2026-12-18T17:23:09.516Z",
+    "postMs": 600.9651999999987,
+    "alpha": 0.9120179922559297,
+    "inputSHA": "b9471f67fd593b0804878dd19984af30e07eb23268632a6a0ae01feba6df89c1",
+    "metrics": {
+      "Baseline": {
+        "ssim": 0.9842745980785684,
+        "deltaE76": 2.752626027237802,
+        "edgeError": 4.101041115638035,
+        "flatExcessPct": 0.0021713842574641335,
+        "rms": 5.815849886643512,
+        "retainedPct": 100,
+        "sha256": "e256c4a82a0d02ea4d422136038d1fab62dcdafd4d5c7a603bd5f2b89ca1ed5b"
+      },
+      "A": {
+        "ssim": 0.9882961597397785,
+        "deltaE76": 2.501884526083605,
+        "edgeError": 3.339883722570306,
+        "flatExcessPct": 0,
+        "rms": 5.396302427425454,
+        "retainedPct": 92.78613672299939,
+        "sha256": "714a5693211638413a39dfa75779e37a45c3b790d89ffd26f59f85e0b0fa577c"
+      },
+      "B": {
+        "ssim": 0.9846378566662134,
+        "deltaE76": 2.703473841598642,
+        "edgeError": 3.820456811673662,
+        "flatExcessPct": 0.0021713842574641335,
+        "rms": 5.6938333389170115,
+        "retainedPct": 97.90199970589475,
+        "sha256": "501cf77f67fd1e4e6ff548820fe163289520c8126e80a2a6a66f0246def32874"
+      },
+      "AB": {
+        "ssim": 0.9885097444422646,
+        "deltaE76": 2.466545166950877,
+        "edgeError": 3.0933746404689084,
+        "flatExcessPct": 0,
+        "rms": 5.320906020593797,
+        "retainedPct": 91.48974138437812,
+        "sha256": "b6de280452761dc86348eb027184856bdd03f76acabb514f5667561212d491df"
+      },
+      "C": {
+        "ssim": 0.9844657716253913,
+        "deltaE76": 2.731619895889658,
+        "edgeError": 3.939855533181262,
+        "flatExcessPct": 0.0021713842574641335,
+        "rms": 5.7838992205678075,
+        "retainedPct": 99.45062773801845,
+        "sha256": "94367933fd1193de3d47079d484cab970539f2849d4b5801e3aa51496b80704c"
+      },
+      "AC": {
+        "ssim": 0.9883961124093953,
+        "deltaE76": 2.489665882048064,
+        "edgeError": 3.197182504705634,
+        "flatExcessPct": 0,
+        "rms": 5.378211981388747,
+        "retainedPct": 92.47508251098726,
+        "sha256": "946a2ccd2d8b232721ff6c29030671a960319a517a6c6f077c13f42101d01f3e"
+      },
+      "BC": {
+        "ssim": 0.9848141757872219,
+        "deltaE76": 2.6850472324844286,
+        "edgeError": 3.6827698323465725,
+        "flatExcessPct": 0.0021713842574641335,
+        "rms": 5.664863419187722,
+        "retainedPct": 97.40387956362937,
+        "sha256": "60d32135cf74c63ee0d5cd5304cc94b3596e17e7334d172ffe155fd30d866867"
+      },
+      "ABC": {
+        "ssim": 0.9886051493946292,
+        "deltaE76": 2.4548673980120332,
+        "edgeError": 2.962765267939458,
+        "flatExcessPct": 0,
+        "rms": 5.304159736878492,
+        "retainedPct": 91.20179922559298,
+        "sha256": "09d0527089f9de8be26315fbaf8464b1c89d8596aca4a22f3c8b68d45ee1a404"
+      },
+      "Fixed": {
+        "ssim": 0.9862994656345165,
+        "deltaE76": 2.5868832306828256,
+        "edgeError": 3.7836497176487596,
+        "flatExcessPct": 0.0006203955021326095,
+        "rms": 5.354677596001281,
+        "retainedPct": 92.0704230743413,
+        "sha256": "44f6b631c770e9e079d677635f5e63bea41dfba62a9b2df3222647d739ea91b9"
+      }
+    },
+    "overlapCheck": {
+      "name": "crop-elden-dancing-lion",
+      "changedInOverlap": 26670,
+      "overlapPixels": 196608,
+      "changedOutside": 0
+    }
+  },
+  {
+    "file": "elden-grafted.jpg",
+    "size": "crop",
+    "x": 1280,
+    "y": 696,
+    "width": 1280,
+    "height": 768,
+    "tiles": 2,
+    "elapsed": 2.838899999976158,
+    "at": "2026-12-18T17:23:16.340Z",
+    "postMs": 867.3065000000006,
+    "alpha": 0.8775523158850166,
+    "inputSHA": "2ffb46b9ae9ffa38b7c1feed3f95c0abca5fb892f885db7c35c2ddd7a440e47f",
+    "metrics": {
+      "Baseline": {
+        "ssim": 0.9741770092691919,
+        "deltaE76": 3.134922394401619,
+        "edgeError": 8.321929155680715,
+        "flatExcessPct": 0.0019379093833572342,
+        "rms": 8.353978049161773,
+        "retainedPct": 100,
+        "sha256": "6c25108de222bdb2f1eab2291ea832f202fcbe7d5a73078106e8fb9adb3f2d5c"
+      },
+      "A": {
+        "ssim": 0.9781907900511836,
+        "deltaE76": 2.9513920361115824,
+        "edgeError": 7.4127367614500175,
+        "flatExcessPct": 0.00048447734583930856,
+        "rms": 7.764735847123689,
+        "retainedPct": 92.94656750867082,
+        "sha256": "fc8662bd9646b992accf29e67431d4f34e2913ed8102f07e0dc0dab7ad0cf0d9"
+      },
+      "B": {
+        "ssim": 0.9762320242658402,
+        "deltaE76": 3.019403327331643,
+        "edgeError": 7.794907257119067,
+        "flatExcessPct": 0.0014534320375179256,
+        "rms": 7.88839279310367,
+        "retainedPct": 94.42678382300971,
+        "sha256": "df542d7e7bcf7359ce00b2ef6c9c7ce28e30db4c1c56613eddfeae9e0df98de6"
+      },
+      "AB": {
+        "ssim": 0.9795135494047728,
+        "deltaE76": 2.889866292101653,
+        "edgeError": 6.9173092542183605,
+        "flatExcessPct": 0.00048447734583930856,
+        "rms": 7.514994843752563,
+        "retainedPct": 89.95708151886522,
+        "sha256": "f3c2ae20510004e435bcfc6380bc7f31fb05885a24a299d0a23f0620b0fb9e68"
+      },
+      "C": {
+        "ssim": 0.9753753026649309,
+        "deltaE76": 3.0204625270461105,
+        "edgeError": 7.82796660465749,
+        "flatExcessPct": 0.0019379093833572342,
+        "rms": 8.011026455306556,
+        "retainedPct": 95.89475107742679,
+        "sha256": "ace506f97f2f7fbce085ff719a350015a24c97da83f00afae60b7c905e944d6f"
+      },
+      "AC": {
+        "ssim": 0.9789437076566678,
+        "deltaE76": 2.8917734456047297,
+        "edgeError": 6.919131546791458,
+        "flatExcessPct": 0.00048447734583930856,
+        "rms": 7.574705096198752,
+        "retainedPct": 90.67183384517976,
+        "sha256": "97aa796f26302e0060c0d7a0cf1978380881f9dca680f46a40526fc526df6b4c"
+      },
+      "BC": {
+        "ssim": 0.9773182769310359,
+        "deltaE76": 2.909123835047225,
+        "edgeError": 7.330089634157761,
+        "flatExcessPct": 0.0014534320375179256,
+        "rms": 7.5514272119795685,
+        "retainedPct": 90.39318953845311,
+        "sha256": "b2101b56db1847e71a281e62117aa4856b8178fd10f183819918696527b690ee"
+      },
+      "ABC": {
+        "ssim": 0.9802066097325234,
+        "deltaE76": 2.832312729183912,
+        "edgeError": 6.4485210831214905,
+        "flatExcessPct": 0.00048447734583930856,
+        "rms": 7.331052783894506,
+        "retainedPct": 87.75523158850166,
+        "sha256": "65dd43f91f7b6c66fe00c8a9b518fa7b5bd9f64c046999baaa1f306eeafeb9a3"
+      },
+      "Fixed": {
+        "ssim": 0.979312383284019,
+        "deltaE76": 2.800091291058271,
+        "edgeError": 7.330198909434102,
+        "flatExcessPct": 0.0009689546916786171,
+        "rms": 7.364783293416336,
+        "retainedPct": 88.15899742704386,
+        "sha256": "1493b3d82b4257647dde5611bb39fe2ccc19e90f0c0a55dde611ef07d0475754"
+      }
+    },
+    "overlapCheck": {
+      "name": "crop-elden-grafted",
+      "changedInOverlap": 80371,
+      "overlapPixels": 196608,
+      "changedOutside": 0
+    }
+  },
+  {
+    "file": "fc26-kit.jpg",
+    "size": "crop",
+    "x": 1280,
+    "y": 696,
+    "width": 1280,
+    "height": 768,
+    "tiles": 2,
+    "elapsed": 2.8076999999284746,
+    "at": "2026-12-18T17:23:22.904Z",
+    "postMs": 579.5322000000015,
+    "alpha": 0.8363818561113686,
+    "inputSHA": "5b07dd199aa47c41c7ad1c2af41fe7afcf02babcd397f2749f5b596671172486",
+    "metrics": {
+      "Baseline": {
+        "ssim": 0.9904859078091501,
+        "deltaE76": 4.337342503399632,
+        "edgeError": 7.602020222977448,
+        "flatExcessPct": 0.0009730395078366169,
+        "rms": 7.801714473437451,
+        "retainedPct": 100,
+        "sha256": "6e28210446b7e52ed20b1e19b5dd28ae22e398f8601b75083fd2052c0f41c803"
+      },
+      "A": {
+        "ssim": 0.992578227960884,
+        "deltaE76": 4.127065835114483,
+        "edgeError": 6.276646240469668,
+        "flatExcessPct": 0.00024325987695915423,
+        "rms": 7.351143243041126,
+        "retainedPct": 94.22471519650728,
+        "sha256": "08b7d3189fcec83fe419a7bb1eab627e91b573d9fc5cc405f5b726e4b2ba92d0"
+      },
+      "B": {
+        "ssim": 0.9926426967680901,
+        "deltaE76": 3.850527313375246,
+        "edgeError": 5.5725484548748545,
+        "flatExcessPct": 0,
+        "rms": 6.237898059919397,
+        "retainedPct": 79.95547749353825,
+        "sha256": "210010a9e30675c5f03ced01604ca94a9a6645b214bd42843c8db4b71a60e731"
+      },
+      "AB": {
+        "ssim": 0.9938816807917664,
+        "deltaE76": 3.892962219199372,
+        "edgeError": 4.4627316388481955,
+        "flatExcessPct": 0,
+        "rms": 6.5316502693335785,
+        "retainedPct": 83.72070384749317,
+        "sha256": "80e8b9fc3b8ad3740c4a6d6d2f9b0dcddc6cd5c92ce6cfc37355eca85a02d78d"
+      },
+      "C": {
+        "ssim": 0.9905396052656702,
+        "deltaE76": 4.316973489871197,
+        "edgeError": 7.556822014085453,
+        "flatExcessPct": 0.0007297796308774627,
+        "rms": 7.789695776071468,
+        "retainedPct": 99.84594799762407,
+        "sha256": "bec99767e7795c448e973d4f9c7df89515e07ba762cf2768cd75cafd56c6276f"
+      },
+      "AC": {
+        "ssim": 0.9926105184092652,
+        "deltaE76": 4.117947074641894,
+        "edgeError": 6.231935615034375,
+        "flatExcessPct": 0.00024325987695915423,
+        "rms": 7.344441479893771,
+        "retainedPct": 94.13881403759954,
+        "sha256": "d20a194fd8701e36ec68d4bf911b644be7209099a7468c7d5e982f0004f171c2"
+      },
+      "BC": {
+        "ssim": 0.9926843449921272,
+        "deltaE76": 3.8324877786961653,
+        "edgeError": 5.532919544460931,
+        "flatExcessPct": 0,
+        "rms": 6.224665558668538,
+        "retainedPct": 79.78586732264682,
+        "sha256": "f2de201d41940e79dd8de98ba13d56638b5a86232d93eac7d94084851cbfc626"
+      },
+      "ABC": {
+        "ssim": 0.993908536382341,
+        "deltaE76": 3.8842803845092795,
+        "edgeError": 4.421767216389956,
+        "flatExcessPct": 0,
+        "rms": 6.525212432144544,
+        "retainedPct": 83.63818561113686,
+        "sha256": "b20beb0348a3cb95d7be76de317faac9a684a05967173bce869149b22a642c76"
+      },
+      "Fixed": {
+        "ssim": 0.9929216642310907,
+        "deltaE76": 3.712691797629517,
+        "edgeError": 6.39894361858001,
+        "flatExcessPct": 0.00024325987695915423,
+        "rms": 6.570358225002736,
+        "retainedPct": 84.21685063421481,
+        "sha256": "b350403a998861e30aac67884748babef4d798fdd6e06081eca003b915c17caa"
+      }
+    },
+    "overlapCheck": {
+      "name": "crop-fc26-kit",
+      "changedInOverlap": 25031,
+      "overlapPixels": 196608,
+      "changedOutside": 0
+    }
+  },
+  {
+    "file": "forza-paint.jpg",
+    "size": "crop",
+    "x": 1280,
+    "y": 696,
+    "width": 1280,
+    "height": 768,
+    "tiles": 2,
+    "elapsed": 2.8066999999284743,
+    "at": "2026-12-18T17:23:29.166Z",
+    "postMs": 599.0511000000006,
+    "alpha": 0.8514921150643965,
+    "inputSHA": "7f9af2895a9ddd805c66f73fe84595a14ed391b94bf52a159c414a1a381f3ed1",
+    "metrics": {
+      "Baseline": {
+        "ssim": 0.9715999564464277,
+        "deltaE76": 3.9913736552750323,
+        "edgeError": 14.433128269108032,
+        "flatExcessPct": 0.012979812385625419,
+        "rms": 11.250809297062466,
+        "retainedPct": 100,
+        "sha256": "50c27615afa13fd6ae03dbf039b59d846d5a3874e91578e8f68e926ec38f99f3"
+      },
+      "A": {
+        "ssim": 0.9760038755037205,
+        "deltaE76": 3.770753469544438,
+        "edgeError": 12.341526297870631,
+        "flatExcessPct": 0.003044647349714604,
+        "rms": 10.49307772010422,
+        "retainedPct": 93.26509269732192,
+        "sha256": "44a4f2034c20a24ebe3bcd501f45c6d9ab4f3d812f122e7166b109bf723936f2"
+      },
+      "B": {
+        "ssim": 0.9739693842790527,
+        "deltaE76": 3.781263244508417,
+        "edgeError": 12.485495125240647,
+        "flatExcessPct": 0.009454431243850614,
+        "rms": 10.24362449132064,
+        "retainedPct": 91.04789016373431,
+        "sha256": "b83ae89efeb1d48542761165a08c25fffb10cbca6a5d352e940746dd35d07c7e"
+      },
+      "AB": {
+        "ssim": 0.9775107244121222,
+        "deltaE76": 3.654928755159939,
+        "edgeError": 10.619046875137006,
+        "flatExcessPct": 0.0012819567788272018,
+        "rms": 9.93918580924923,
+        "retainedPct": 88.34196320298759,
+        "sha256": "37a370ddafc11fd3662904745c0d428c9ba5f4c106c6da64f7aeb8993383affb"
+      },
+      "C": {
+        "ssim": 0.9725881446204413,
+        "deltaE76": 3.8601450611475343,
+        "edgeError": 13.896269033064083,
+        "flatExcessPct": 0.005608560907369008,
+        "rms": 10.483900970794682,
+        "retainedPct": 93.18352745994888,
+        "sha256": "68657606f80465c5562046f519d8c11f18790b06653dcda96a0de9f0050327fd"
+      },
+      "AC": {
+        "ssim": 0.9766341951849586,
+        "deltaE76": 3.7110874592244363,
+        "edgeError": 11.897753655488678,
+        "flatExcessPct": 0.00016024459735340023,
+        "rms": 10.076016750309487,
+        "retainedPct": 89.55815074512276,
+        "sha256": "0c4d15d0f8a5f114bb14383093d384a846212d5b50995447a4ac86eeeb3ed96e"
+      },
+      "BC": {
+        "ssim": 0.9746908203316794,
+        "deltaE76": 3.669794667197884,
+        "edgeError": 12.079686111255196,
+        "flatExcessPct": 0.0036856257391282054,
+        "rms": 9.626221383064951,
+        "retainedPct": 85.56025730147532,
+        "sha256": "fdae84c52457eea1289f057204d444ce964d8d7a9652ccacf61425c0beb4fdf9"
+      },
+      "ABC": {
+        "ssim": 0.9779894808229945,
+        "deltaE76": 3.6019763263287583,
+        "edgeError": 10.2774859092141,
+        "flatExcessPct": 0.00016024459735340023,
+        "rms": 9.579975404541893,
+        "retainedPct": 85.14921150643964,
+        "sha256": "9f606cc88186d833b023ba790e8a745f9c2c440d5acf7e301fcb9cd6f5cddcbd"
+      },
+      "Fixed": {
+        "ssim": 0.9785465857307329,
+        "deltaE76": 3.4271423074696648,
+        "edgeError": 12.300479579170716,
+        "flatExcessPct": 0.004647093323248606,
+        "rms": 9.59530051669831,
+        "retainedPct": 85.28542492675261,
+        "sha256": "8b6e13cf93e8a7dd522932853b83dc0c0fcb96bea90525196006b776330dfe3c"
+      }
+    },
+    "overlapCheck": {
+      "name": "crop-forza-paint",
+      "changedInOverlap": 59209,
+      "overlapPixels": 196608,
+      "changedOutside": 0
+    }
+  },
+  {
+    "file": "hellblade-eye.jpg",
+    "size": "crop",
+    "x": 1280,
+    "y": 696,
+    "width": 1280,
+    "height": 768,
+    "tiles": 2,
+    "elapsed": 2.8256999999284744,
+    "at": "2026-12-18T17:23:35.186Z",
+    "postMs": 1102.0426000000007,
+    "alpha": 0.9408923669980345,
+    "inputSHA": "c3068219ead082969541379dd3fe1973da7fff662912566c9dc79c3aa14546ac",
+    "metrics": {
+      "Baseline": {
+        "ssim": 0.9797552422067294,
+        "deltaE76": 1.24597753486405,
+        "edgeError": 7.069717830882226,
+        "flatExcessPct": 0,
+        "rms": 2.9084779719809233,
+        "retainedPct": 100,
+        "sha256": "a37ca3ea380988b72169a6d6f557f38754955cb350bc404e8697c7beae17edb7"
+      },
+      "A": {
+        "ssim": 0.9811619228706391,
+        "deltaE76": 1.1963351354059601,
+        "edgeError": 5.521508150437999,
+        "flatExcessPct": 0,
+        "rms": 2.7891094280988193,
+        "retainedPct": 95.89584156964395,
+        "sha256": "e859b40ec86a5245473a6d3aedf17fe1d6eb023f28a397c11cac2f0c140b4ded"
+      },
+      "B": {
+        "ssim": 0.9798218713997204,
+        "deltaE76": 1.2306495865862574,
+        "edgeError": 6.792330897366931,
+        "flatExcessPct": 0,
+        "rms": 2.8160579828785535,
+        "retainedPct": 96.8223933620022,
+        "sha256": "7a6961cd117f5961c709781c85b37e8b5052bf2e8f5bfa0cc18a9caf102a5dc2"
+      },
+      "AB": {
+        "ssim": 0.9811945962118999,
+        "deltaE76": 1.189791083989786,
+        "edgeError": 5.291800660067909,
+        "flatExcessPct": 0,
+        "rms": 2.746467124332469,
+        "retainedPct": 94.42970346658288,
+        "sha256": "606c5bccdd0aeae61f941553d8ccdfb0611f30be7cb722a4b259ceacfac73280"
+      },
+      "C": {
+        "ssim": 0.9796234043734008,
+        "deltaE76": 1.2421549270245147,
+        "edgeError": 7.069717830882226,
+        "flatExcessPct": 0,
+        "rms": 2.890260217692615,
+        "retainedPct": 99.37363272255075,
+        "sha256": "813601aef397f808a2fafa15a3804c81d6455c7d359f64a638a3264ce856ddfb"
+      },
+      "AC": {
+        "ssim": 0.9811706949112882,
+        "deltaE76": 1.1947889776655793,
+        "edgeError": 5.521508150437999,
+        "flatExcessPct": 0,
+        "rms": 2.777603116796164,
+        "retainedPct": 95.50022876413183,
+        "sha256": "3d659f2a9a5066e94b714a54db48721153b8f05c1b2a4a3525d89e43aab6c20e"
+      },
+      "BC": {
+        "ssim": 0.9796829955066032,
+        "deltaE76": 1.227277411819022,
+        "edgeError": 6.792330897366931,
+        "flatExcessPct": 0,
+        "rms": 2.8044483513795644,
+        "retainedPct": 96.42322817626479,
+        "sha256": "7a27612955669d49330a24db1146c8809265daed7b871e2f1ca786d48eac29ee"
+      },
+      "ABC": {
+        "ssim": 0.981201903014132,
+        "deltaE76": 1.1883354523002143,
+        "edgeError": 5.291800660067909,
+        "flatExcessPct": 0,
+        "rms": 2.7365647234187738,
+        "retainedPct": 94.08923669980345,
+        "sha256": "678c797c87659d97ef4534a8b6aaaa29625b7dc11dc38490f3f7a651d8aebe5a"
+      },
+      "Fixed": {
+        "ssim": 0.9798096071225334,
+        "deltaE76": 1.2163079708319933,
+        "edgeError": 6.815369548993807,
+        "flatExcessPct": 0,
+        "rms": 2.8171408109345215,
+        "retainedPct": 96.85962342069267,
+        "sha256": "fd21bdefba187ae74271f10201a5a54e740072603c952003ad287a51e1ae48b8"
+      }
+    },
+    "overlapCheck": {
+      "name": "crop-hellblade-eye",
+      "changedInOverlap": 5232,
+      "overlapPixels": 196608,
+      "changedOutside": 0
+    }
+  },
+  {
+    "file": "hellblade-fire.jpg",
+    "size": "crop",
+    "x": 1280,
+    "y": 696,
+    "width": 1280,
+    "height": 768,
+    "tiles": 2,
+    "elapsed": 2.758399999976158,
+    "at": "2026-12-18T17:23:41.801Z",
+    "postMs": 699.5763000000006,
+    "alpha": 0.797645413954354,
+    "inputSHA": "354203a5f8f6df38f047a4084bbd7f08c4878def71e7ca535199bf90385d6733",
+    "metrics": {
+      "Baseline": {
+        "ssim": 0.9692730421251377,
+        "deltaE76": 15.640729124074605,
+        "edgeError": 5.080493165013713,
+        "flatExcessPct": 0.02612129077670971,
+        "rms": 22.46280350038715,
+        "retainedPct": 100,
+        "sha256": "023243872f7b2db1d0fa2843f5a674b38d3fdfc996cf53eacbb8ab228e3938e3"
+      },
+      "A": {
+        "ssim": 0.9766480509896541,
+        "deltaE76": 14.942326215720122,
+        "edgeError": 4.046091785726034,
+        "flatExcessPct": 0.0038494533776203778,
+        "rms": 21.521799735090653,
+        "retainedPct": 95.8108356097213,
+        "sha256": "6f5b1a2a49c1cb8d5b995cfaa736cef92b394e12570f0a329b2811d38aff30dc"
+      },
+      "B": {
+        "ssim": 0.9839670410603903,
+        "deltaE76": 9.380915372285306,
+        "edgeError": 3.781826768513673,
+        "flatExcessPct": 0.0002749609555443127,
+        "rms": 13.611846379426135,
+        "retainedPct": 60.59727308388524,
+        "sha256": "ed736ea2c6a3000e5e3016c354772d80a29c5d68a60a614158409de86f5d4b9a"
+      },
+      "AB": {
+        "ssim": 0.9851307046878834,
+        "deltaE76": 12.477658371714972,
+        "edgeError": 2.91324597546943,
+        "flatExcessPct": 0,
+        "rms": 17.99111985987508,
+        "retainedPct": 80.09294057869936,
+        "sha256": "642b458e2c7f49bee3099966a4de0be4adaa778a526592255eca169260b8b09d"
+      },
+      "C": {
+        "ssim": 0.9704039623500249,
+        "deltaE76": 15.429429271497506,
+        "edgeError": 4.95894400567503,
+        "flatExcessPct": 0.02612129077670971,
+        "rms": 22.283215235851564,
+        "retainedPct": 99.20050823338909,
+        "sha256": "8eb28980fb4a55d7ce260e1263af014ec452fa2af48a9d680f2f89bc6c975c96"
+      },
+      "AC": {
+        "ssim": 0.9772143341502602,
+        "deltaE76": 14.851968033235533,
+        "edgeError": 3.9626327357399225,
+        "flatExcessPct": 0.0038494533776203778,
+        "rms": 21.444316774470295,
+        "retainedPct": 95.4658966504368,
+        "sha256": "31b73163a45f56f737bbaa77d941a4986ab5c11382376f948c8eaa70c0831117"
+      },
+      "BC": {
+        "ssim": 0.9848325646633197,
+        "deltaE76": 9.225482773482176,
+        "edgeError": 3.67435719016725,
+        "flatExcessPct": 0.0002749609555443127,
+        "rms": 13.430196999558127,
+        "retainedPct": 59.78860563565298,
+        "sha256": "ecffef7b6c83c74e1d36b243c45e5947a3ff8cd260fa0fa30df6bf3f6701def1"
+      },
+      "ABC": {
+        "ssim": 0.9855662583617021,
+        "deltaE76": 12.399186326099864,
+        "edgeError": 2.8412718401902355,
+        "flatExcessPct": 0,
+        "rms": 17.91735219664162,
+        "retainedPct": 79.7645413954354,
+        "sha256": "b6d47a4ddc696320c8a3e52d688beb5fd06e257b7c8534fa538cf030e8601012"
+      },
+      "Fixed": {
+        "ssim": 0.9795664843967907,
+        "deltaE76": 12.201553495864857,
+        "edgeError": 4.0822955673239,
+        "flatExcessPct": 0.007423945799696443,
+        "rms": 17.930735310780335,
+        "retainedPct": 79.82412039739962,
+        "sha256": "3305dd522ef9f0ecc88558a2649195db5e68410a44a409de16a916f1bb82d128"
+      }
+    },
+    "overlapCheck": {
+      "name": "crop-hellblade-fire",
+      "changedInOverlap": 128966,
+      "overlapPixels": 196608,
+      "changedOutside": 0
+    }
+  },
+  {
+    "file": "hogwarts-wand.jpg",
+    "size": "crop",
+    "x": 1280,
+    "y": 696,
+    "width": 1280,
+    "height": 768,
+    "tiles": 2,
+    "elapsed": 2.8467999999523164,
+    "at": "2026-12-18T17:23:48.050Z",
+    "postMs": 870.6043999999965,
+    "alpha": 0.9077884772519951,
+    "inputSHA": "03638fa1fde4681f28c0827a1e2bd9ef2130a41c7216498e34add8b305642783",
+    "metrics": {
+      "Baseline": {
+        "ssim": 0.9589440148182439,
+        "deltaE76": 5.035649842593798,
+        "edgeError": 10.068987978546978,
+        "flatExcessPct": 0.0009720503133242176,
+        "rms": 8.9566632747135,
+        "retainedPct": 100,
+        "sha256": "5282dc39a33fb1e027686fcd1523d0e8f6ebda15ed506acc3de046b8e509af0e"
+      },
+      "A": {
+        "ssim": 0.9653611818541579,
+        "deltaE76": 4.8457300085873145,
+        "edgeError": 8.301452504991211,
+        "flatExcessPct": 0,
+        "rms": 8.51055553981323,
+        "retainedPct": 95.01926419228326,
+        "sha256": "f6dd757a9cd86d8a7fab187a3c9e3af2f1518e6471dbadba033a0dc48220e0c6"
+      },
+      "B": {
+        "ssim": 0.9621545617370622,
+        "deltaE76": 4.715550879846479,
+        "edgeError": 9.044971797284152,
+        "flatExcessPct": 0.0006480335422161451,
+        "rms": 8.297136802078969,
+        "retainedPct": 92.63647127947176,
+        "sha256": "3d76646b016f662aabd05fec6b18a8ca1d0111a2fe4609864753945f94597ffb"
+      },
+      "AB": {
+        "ssim": 0.9671077829554673,
+        "deltaE76": 4.708658944033572,
+        "edgeError": 7.437961809248648,
+        "flatExcessPct": 0.00016200838555403629,
+        "rms": 8.184548534696148,
+        "retainedPct": 91.37943767298711,
+        "sha256": "910103614c6e57496b18e5b137637e87ca406c568477f2285c57811540fab3db"
+      },
+      "C": {
+        "ssim": 0.9597040933808334,
+        "deltaE76": 4.966301426318153,
+        "edgeError": 9.915009131237701,
+        "flatExcessPct": 0.0008100419277701814,
+        "rms": 8.835150362663958,
+        "retainedPct": 98.6433238771787,
+        "sha256": "92529ec9c2162995d06dfb1a0786599f00d1d0c27e11b9550ff04c87e2532ead"
+      },
+      "AC": {
+        "ssim": 0.965845692353864,
+        "deltaE76": 4.818092120310241,
+        "edgeError": 8.174739772808302,
+        "flatExcessPct": 0,
+        "rms": 8.449329854762132,
+        "retainedPct": 94.33568724880307,
+        "sha256": "b72aeae2650094e065b2212ad0192b732f08bc3055e4ebf0db0778b86f4c1509"
+      },
+      "BC": {
+        "ssim": 0.9628020706579055,
+        "deltaE76": 4.656456752362967,
+        "edgeError": 8.924493928226738,
+        "flatExcessPct": 0.00016200838555403629,
+        "rms": 8.19685191276745,
+        "retainedPct": 91.5168033156817,
+        "sha256": "66a1c16611cb1b4143e7db582f2b77f4c597a7a4c036d326d248050dcbddaa46"
+      },
+      "ABC": {
+        "ssim": 0.967532104988383,
+        "deltaE76": 4.682826400604551,
+        "edgeError": 7.331171899459483,
+        "flatExcessPct": 0,
+        "rms": 8.130755715411036,
+        "retainedPct": 90.77884772519951,
+        "sha256": "907fe5a2b07ac49098b2dc6dfd68963a4bd6392630c235a956066d438ccb6f2e"
+      },
+      "Fixed": {
+        "ssim": 0.9645800982533922,
+        "deltaE76": 4.590628316611785,
+        "edgeError": 9.1677778334828,
+        "flatExcessPct": 0.0006480335422161451,
+        "rms": 8.148398945092286,
+        "retainedPct": 90.97583212820884,
+        "sha256": "ff25d8265ef66af337b955235b1e9d81c662cb0790f08f4ff8abe436ce750a71"
+      }
+    },
+    "overlapCheck": {
+      "name": "crop-hogwarts-wand",
+      "changedInOverlap": 53457,
+      "overlapPixels": 196608,
+      "changedOutside": 0
+    }
+  },
+  {
+    "file": "horizon-sunlit-ruins.jpg",
+    "size": "crop",
+    "x": 1280,
+    "y": 696,
+    "width": 1280,
+    "height": 768,
+    "tiles": 2,
+    "elapsed": 2.8021999999284746,
+    "at": "2026-12-18T17:23:54.036Z",
+    "postMs": 988.4667000000045,
+    "alpha": 0.8866292108946275,
+    "inputSHA": "ede8ccb4f318eb452b5da08d537d286c5e75971f81b4cc0cf8007dec3b7d4205",
+    "metrics": {
+      "Baseline": {
+        "ssim": 0.9599261274306363,
+        "deltaE76": 4.0037497277840455,
+        "edgeError": 11.534219127676481,
+        "flatExcessPct": 0.2238889510802642,
+        "rms": 10.007153203302876,
+        "retainedPct": 100,
+        "sha256": "96b83d00989c62b072bc9dda19df1573c6c141cc80dc9236539fd750fef57b37"
+      },
+      "A": {
+        "ssim": 0.9697757338416313,
+        "deltaE76": 3.754488439554095,
+        "edgeError": 10.114647419983283,
+        "flatExcessPct": 0.06473310976885899,
+        "rms": 9.337081846707212,
+        "retainedPct": 93.30407616449297,
+        "sha256": "41c6230f5c89ad5bfdb02b05576b70513b217e8d6ca38990c3a9c9da0dec6a36"
+      },
+      "B": {
+        "ssim": 0.9642929008412414,
+        "deltaE76": 3.767932298580482,
+        "edgeError": 10.520249434685038,
+        "flatExcessPct": 0.1499082542015682,
+        "rms": 9.188708130630635,
+        "retainedPct": 91.82139959242244,
+        "sha256": "9346ec4044f112dfd69c507f50d174e5d3da01f0f5cac6cbbfd275feef99c954"
+      },
+      "AB": {
+        "ssim": 0.9732299038127107,
+        "deltaE76": 3.6288551489979515,
+        "edgeError": 9.135874465392313,
+        "flatExcessPct": 0.03212319732890747,
+        "rms": 8.891154856611417,
+        "retainedPct": 88.84799378985103,
+        "sha256": "e8af289039f1b1aed19041090f2a21c19b4f3542a2df15f2204f7f53f2e44622"
+      },
+      "C": {
+        "ssim": 0.9601662990966008,
+        "deltaE76": 3.9793309130542283,
+        "edgeError": 11.504080277023082,
+        "flatExcessPct": 0.22096866041399987,
+        "rms": 9.969245309991186,
+        "retainedPct": 99.62119203592108,
+        "sha256": "2c0ddee52eb2ab48ca39d775d4f8e2adbebc280371319a5829b44bf5ff8f8bd9"
+      },
+      "AC": {
+        "ssim": 0.969945100372524,
+        "deltaE76": 3.7439067955071406,
+        "edgeError": 10.083415131798837,
+        "flatExcessPct": 0.06278624932468278,
+        "rms": 9.316833607423955,
+        "retainedPct": 93.10173850789974,
+        "sha256": "575320c446f069a68e758800947942e15382f602cd07bc01129e55874ac7708a"
+      },
+      "BC": {
+        "ssim": 0.9645145849015395,
+        "deltaE76": 3.744559143593648,
+        "edgeError": 10.490460485580991,
+        "flatExcessPct": 0.14747467864634795,
+        "rms": 9.152982506193299,
+        "retainedPct": 91.46439871803244,
+        "sha256": "a1a19fb6da674c6340a045c446d28cc7593e74545036f46cc40954848ae2703d"
+      },
+      "ABC": {
+        "ssim": 0.9733814839185864,
+        "deltaE76": 3.6187647338286473,
+        "edgeError": 9.107314070797289,
+        "flatExcessPct": 0.031636482217863415,
+        "rms": 8.872634347946072,
+        "retainedPct": 88.66292108946276,
+        "sha256": "152aa48791945c8ea3f5928d44796c90a2f8b08f0e9d766dd74e0d705a1fad8b"
+      },
+      "Fixed": {
+        "ssim": 0.9670458776686347,
+        "deltaE76": 3.576835898753709,
+        "edgeError": 10.255368224691164,
+        "flatExcessPct": 0.1435809577579955,
+        "rms": 8.893315831995972,
+        "retainedPct": 88.86958809684977,
+        "sha256": "8fef7e19b4b9bbb9ed78e3649fb1d5a13c8515d411c49534f523d97b82d5daf2"
+      }
+    },
+    "overlapCheck": {
+      "name": "crop-horizon-sunlit-ruins",
+      "changedInOverlap": 37343,
+      "overlapPixels": 196608,
+      "changedOutside": 0
+    }
+  },
+  {
+    "file": "requiem-grace-rain.jpg",
+    "size": "crop",
+    "x": 1280,
+    "y": 696,
+    "width": 1280,
+    "height": 768,
+    "tiles": 2,
+    "elapsed": 3.0372000000476835,
+    "at": "2026-12-18T17:24:01.145Z",
+    "postMs": 552.9196000000011,
+    "alpha": 0.907418881856998,
+    "inputSHA": "2a4399be29250f325e337f2d4e2784db9b45bf4ca8266403c0a2065994c92a33",
+    "metrics": {
+      "Baseline": {
+        "ssim": 0.9490813847020072,
+        "deltaE76": 2.6032312242326245,
+        "edgeError": 14.131558872947311,
+        "flatExcessPct": 0.008819910036917624,
+        "rms": 7.243914930550354,
+        "retainedPct": 100,
+        "sha256": "84a84e476b561d260efdef59ae0a6e74ff15718448b5bc7d563964d0f5a5af07"
+      },
+      "A": {
+        "ssim": 0.9573609701762498,
+        "deltaE76": 2.4952594446011784,
+        "edgeError": 11.285121887278104,
+        "flatExcessPct": 0.0006999928600728273,
+        "rms": 6.839541584638486,
+        "retainedPct": 94.4177513155701,
+        "sha256": "dd580ae386637e4671a1edaece9cad1ea566c1d51c9f03691ae7e15831a92e16"
+      },
+      "B": {
+        "ssim": 0.9508614187586965,
+        "deltaE76": 2.555235132188195,
+        "edgeError": 12.305888179745542,
+        "flatExcessPct": 0.007139927172742838,
+        "rms": 6.984483190538194,
+        "retainedPct": 96.41862525306534,
+        "sha256": "ddc6d5b0cccee744161908c3d796a9dbba7a0118e5362177007799d6287bd2cc"
+      },
+      "AB": {
+        "ssim": 0.9583318587012997,
+        "deltaE76": 2.4722757973969625,
+        "edgeError": 9.81828090066519,
+        "flatExcessPct": 0.0002799971440291309,
+        "rms": 6.704103868568532,
+        "retainedPct": 92.54807563096533,
+        "sha256": "d9fa0ca9d353df5b18070eb989961d2af78b979e51eabe6cc616c5cb5c1cfae9"
+      },
+      "C": {
+        "ssim": 0.9514663384726998,
+        "deltaE76": 2.534274100771427,
+        "edgeError": 13.013116099898626,
+        "flatExcessPct": 0.008399914320873928,
+        "rms": 6.9700899562689225,
+        "retainedPct": 96.21993111588586,
+        "sha256": "b5de33c7ea4a50fc82ad890c9bc64569e7a937a526f599a04994374892bf5ef7"
+      },
+      "AC": {
+        "ssim": 0.9585393683784242,
+        "deltaE76": 2.4643930941362533,
+        "edgeError": 10.354342106126683,
+        "flatExcessPct": 0.0006999928600728273,
+        "rms": 6.6980861834189485,
+        "retainedPct": 92.46500335295991,
+        "sha256": "75a689cc1ba08cdc402edb0a8d0a808f9f61a93ca1d12cbaa8e5a3744ce401a2"
+      },
+      "BC": {
+        "ssim": 0.9530871585642526,
+        "deltaE76": 2.489635100046391,
+        "edgeError": 11.351181872038875,
+        "flatExcessPct": 0.0069999286007282726,
+        "rms": 6.7309726114438275,
+        "retainedPct": 92.91899029703879,
+        "sha256": "26b9e90ba4d302bc248538dd0f0b7836a8de360eb0dd5210bcb9de1c2811b779"
+      },
+      "ABC": {
+        "ssim": 0.9594494378422381,
+        "deltaE76": 2.4421887769430097,
+        "edgeError": 9.019412341134377,
+        "flatExcessPct": 0.0002799971440291309,
+        "rms": 6.573265186547216,
+        "retainedPct": 90.7418881856998,
+        "sha256": "9cd0f33810a54671dd59f3cbca3822fb12faf56cc44d431dbe1019906a0e58ca"
+      },
+      "Fixed": {
+        "ssim": 0.9554021312013051,
+        "deltaE76": 2.413985438628925,
+        "edgeError": 12.856134621769533,
+        "flatExcessPct": 0.005179947164538921,
+        "rms": 6.607495382192442,
+        "retainedPct": 91.21442542520911,
+        "sha256": "703fc1f37d4505c4e24c375d8cff13e660255db6967bd5cacec25f75cfa84224"
+      }
+    },
+    "overlapCheck": {
+      "name": "crop-requiem-grace-rain",
+      "changedInOverlap": 66527,
+      "overlapPixels": 196608,
+      "changedOutside": 0
+    }
+  },
+  {
+    "file": "requiem-grace-rim.jpg",
+    "size": "crop",
+    "x": 1280,
+    "y": 696,
+    "width": 1280,
+    "height": 768,
+    "tiles": 2,
+    "elapsed": 2.7793000000715256,
+    "at": "2026-12-18T17:24:07.627Z",
+    "postMs": 551.1555000000008,
+    "alpha": 0.9255765378499459,
+    "inputSHA": "aebc142779d717d789626b2760059dabb7c7ba7aaae6e33e5ee8fa36e132029c",
+    "metrics": {
+      "Baseline": {
+        "ssim": 0.9873338728966023,
+        "deltaE76": 1.3171221021956734,
+        "edgeError": 5.842204810919564,
+        "flatExcessPct": 0.00325914490329774,
+        "rms": 3.5415673814208444,
+        "retainedPct": 100,
+        "sha256": "26ca9b7c507e0c10ab7ddba86a74ab6ee6514ca15ca851824f6c3502bd5a6c09"
+      },
+      "A": {
+        "ssim": 0.9893504685144052,
+        "deltaE76": 1.239718430243918,
+        "edgeError": 4.979923664597632,
+        "flatExcessPct": 0.0022299412496247697,
+        "rms": 3.3127562097915013,
+        "retainedPct": 93.53926815483752,
+        "sha256": "9027ca81ad2ec3e0a16afc1ea1808c7ca79930be8db8ed43ed1cc5499f491862"
+      },
+      "B": {
+        "ssim": 0.9875704538549572,
+        "deltaE76": 1.3001129209566749,
+        "edgeError": 5.658192812839683,
+        "flatExcessPct": 0.0024014751919035978,
+        "rms": 3.475587800318918,
+        "retainedPct": 98.13699489530943,
+        "sha256": "579ab45d00793ad1c22823fbf8a4f22aabf100a51dc9d175dd28984dbda69001"
+      },
+      "AB": {
+        "ssim": 0.9894781427554594,
+        "deltaE76": 1.2345027953873555,
+        "edgeError": 4.820732326899813,
+        "flatExcessPct": 0.0005146018268364853,
+        "rms": 3.2834805579830646,
+        "retainedPct": 92.7126383422292,
+        "sha256": "c0739bc010c0f018f9a897d0e1aa82145d79a6e814e44cc62dad41a605236c4a"
+      },
+      "C": {
+        "ssim": 0.987471297109599,
+        "deltaE76": 1.3076777466490144,
+        "edgeError": 5.8203207192761415,
+        "flatExcessPct": 0.00325914490329774,
+        "rms": 3.5284800660632762,
+        "retainedPct": 99.6304654423286,
+        "sha256": "d7e5fe7332db1c551d15258ba3d01287a669a75b259534dabf8970ed134f31b8"
+      },
+      "AC": {
+        "ssim": 0.9894056133023278,
+        "deltaE76": 1.2376983486432163,
+        "edgeError": 4.96515630616681,
+        "flatExcessPct": 0.0022299412496247697,
+        "rms": 3.3070505161426613,
+        "retainedPct": 93.37816170014258,
+        "sha256": "090f7deba31b40db29ecbc8d764d93cace5a2ad20e19dad04df5b0e24ce7a4c7"
+      },
+      "BC": {
+        "ssim": 0.9876530950674384,
+        "deltaE76": 1.296479624385213,
+        "edgeError": 5.642312682601042,
+        "flatExcessPct": 0.0024014751919035978,
+        "rms": 3.466667996919817,
+        "retainedPct": 97.88513456234233,
+        "sha256": "f0bc3f6b7a3026117f950e7f5cfd1aad30522e82afaf0679ee6bfe3caab60f4b"
+      },
+      "ABC": {
+        "ssim": 0.9895309694139978,
+        "deltaE76": 1.2324739807230358,
+        "edgeError": 4.8064987502526595,
+        "flatExcessPct": 0.0005146018268364853,
+        "rms": 3.277991675457804,
+        "retainedPct": 92.55765378499459,
+        "sha256": "6bfb00c8bc9ea9150f9b7f328eca6b2f3a0047a1d92aef9b520d2cdab58b444b"
+      },
+      "Fixed": {
+        "ssim": 0.9878807682186468,
+        "deltaE76": 1.2851091048341439,
+        "edgeError": 5.475712915867494,
+        "flatExcessPct": 0.0030876109610189118,
+        "rms": 3.357331975256393,
+        "retainedPct": 94.79791328746263,
+        "sha256": "8c62e3502e13d92afe1bb6b50f6642148bdba44996712ca5d0980c65a4da0dd7"
+      }
+    },
+    "overlapCheck": {
+      "name": "crop-requiem-grace-rim",
+      "changedInOverlap": 8865,
+      "overlapPixels": 196608,
+      "changedOutside": 0
+    }
+  },
+  {
+    "file": "rift-fur.jpg",
+    "size": "crop",
+    "x": 1280,
+    "y": 696,
+    "width": 1280,
+    "height": 768,
+    "tiles": 2,
+    "elapsed": 2.903299999952316,
+    "at": "2026-12-18T17:24:14.326Z",
+    "postMs": 517.5806000000011,
+    "alpha": 0.8452336401363502,
+    "inputSHA": "69b414a95d50f6d42686b8ccd5066d20760971b7e325122c23830ffce1b63238",
+    "metrics": {
+      "Baseline": {
+        "ssim": 0.9805341359257628,
+        "deltaE76": 4.155878704412346,
+        "edgeError": 9.510366268312314,
+        "flatExcessPct": 0.130703634798093,
+        "rms": 9.677627575547321,
+        "retainedPct": 100,
+        "sha256": "c6c3050214ba150f19a4592ffcb8c19f6d1d5e88c5a96a8a8dc0279e9381e91f"
+      },
+      "A": {
+        "ssim": 0.9856327467532812,
+        "deltaE76": 3.9747833133327233,
+        "edgeError": 8.173896551136936,
+        "flatExcessPct": 0.03043783276119974,
+        "rms": 9.140274265439793,
+        "retainedPct": 94.44746859793126,
+        "sha256": "1cbfca1dc7de8858882764be0a309fd4114ee095a8381acde9d205dc2babe069"
+      },
+      "B": {
+        "ssim": 0.9851337132432223,
+        "deltaE76": 3.723063439299805,
+        "edgeError": 7.557046488091952,
+        "flatExcessPct": 0.047203056153732215,
+        "rms": 8.144077912543134,
+        "retainedPct": 84.1536611010012,
+        "sha256": "bbe32bae8ef1b28f38ab343954ea805202e354365d43eb34bf079ab98dd514b5"
+      },
+      "AB": {
+        "ssim": 0.9885731519262717,
+        "deltaE76": 3.7590841423730197,
+        "edgeError": 6.449233828282849,
+        "flatExcessPct": 0.00439476729707162,
+        "rms": 8.36970987080183,
+        "retainedPct": 86.48514117188971,
+        "sha256": "718ee88c89b587f91e0d70fb339a4ffdc8a43a3c5117993cf06e5fd3816bdced"
+      },
+      "C": {
+        "ssim": 0.9818182577420245,
+        "deltaE76": 4.071574070733571,
+        "edgeError": 9.03511543236155,
+        "flatExcessPct": 0.12272794599970376,
+        "rms": 9.254453284714248,
+        "retainedPct": 95.62729307849874,
+        "sha256": "00e21bbd01230f13d07c96c5407b6338ec5ad49dc593f54b91fc4f53a7bfddfd"
+      },
+      "AC": {
+        "ssim": 0.9863742185308216,
+        "deltaE76": 3.9316780953266255,
+        "edgeError": 7.794634779169162,
+        "flatExcessPct": 0.030112294442898136,
+        "rms": 8.900267335303218,
+        "retainedPct": 91.9674503469396,
+        "sha256": "3cff74121b72588f2cbd8538a02abf7a052f1eb0aa5b85c55d4f9d18f456d875"
+      },
+      "BC": {
+        "ssim": 0.9859927781817213,
+        "deltaE76": 3.65284383880111,
+        "edgeError": 7.2262102660117895,
+        "flatExcessPct": 0.043296596334113,
+        "rms": 7.835262758974337,
+        "retainedPct": 80.96263983925019,
+        "sha256": "2e49b3572a8f04b4d6af3aedc1f984667b398c1d498f999f9436940ddfbf7fb3"
+      },
+      "ABC": {
+        "ssim": 0.9891176788987833,
+        "deltaE76": 3.721822913207581,
+        "edgeError": 6.1745053753340295,
+        "flatExcessPct": 0.00439476729707162,
+        "rms": 8.179856383563783,
+        "retainedPct": 84.52336401363502,
+        "sha256": "f5864a1cfe9ad0db7c348329839361ed643b31bb8c89422f537cb975922e6240"
+      },
+      "Fixed": {
+        "ssim": 0.985375150489456,
+        "deltaE76": 3.5663868118871975,
+        "edgeError": 8.053897401416855,
+        "flatExcessPct": 0.06771197020673311,
+        "rms": 8.193784943962058,
+        "retainedPct": 84.66728937436567,
+        "sha256": "3fd537d75d929351dde2dbeb86179a4fae80e69b329fc922e632f2dccd3c82b9"
+      }
+    },
+    "overlapCheck": {
+      "name": "crop-rift-fur",
+      "changedInOverlap": 41260,
+      "overlapPixels": 196608,
+      "changedOutside": 0
+    }
+  },
+  {
+    "file": "starfield-quilt.jpg",
+    "size": "crop",
+    "x": 1280,
+    "y": 696,
+    "width": 1280,
+    "height": 768,
+    "tiles": 2,
+    "elapsed": 2.8296999999284744,
+    "at": "2026-12-18T17:24:20.056Z",
+    "postMs": 1181.5120000000024,
+    "alpha": 0.8860199186143479,
+    "inputSHA": "0665136289b4949b9573162ab6de880976231eb9ad5df8c259a813760ea63861",
+    "metrics": {
+      "Baseline": {
+        "ssim": 0.9767284191084539,
+        "deltaE76": 3.7854336903684946,
+        "edgeError": 14.426186711461266,
+        "flatExcessPct": 0.0017903937238561826,
+        "rms": 7.528566541400446,
+        "retainedPct": 100,
+        "sha256": "e44ebb7cc6eaa9a1c5efa4244dd54aba7c5f3fd7b421aaace0b415a8071fad24"
+      },
+      "A": {
+        "ssim": 0.9821804706532835,
+        "deltaE76": 3.5990167047521253,
+        "edgeError": 12.55875747137042,
+        "flatExcessPct": 0.000325526131610215,
+        "rms": 7.069575693460576,
+        "retainedPct": 93.90334341317399,
+        "sha256": "35a004ef0b701d99dec10166dea326789ec65821cc97604d81518affda5f2fc9"
+      },
+      "B": {
+        "ssim": 0.9792407055421217,
+        "deltaE76": 3.507168786829055,
+        "edgeError": 12.969473119315014,
+        "flatExcessPct": 0.0011393414606357525,
+        "rms": 6.9250900758469385,
+        "retainedPct": 91.98417836602863,
+        "sha256": "771904d878f8b55dd7652a6e2830404b629cc7dd7820772fa25fd3f154d7627c"
+      },
+      "AB": {
+        "ssim": 0.9838820718428303,
+        "deltaE76": 3.465127214289047,
+        "edgeError": 11.152110927085005,
+        "flatExcessPct": 0.0001627630658051075,
+        "rms": 6.742869437316573,
+        "retainedPct": 89.56378880676374,
+        "sha256": "e6c4fe0c45fe2dae86f8ecdfe829b4e2d04323444edcb1c1e9e70af32a7f52a3"
+      },
+      "C": {
+        "ssim": 0.9776607158945899,
+        "deltaE76": 3.722507014710115,
+        "edgeError": 14.390643970139035,
+        "flatExcessPct": 0.00130210452644086,
+        "rms": 7.3873031380563585,
+        "retainedPct": 98.12363479067014,
+        "sha256": "ba549996e3437ead6c21fc0dedaab4893d1d05f114c8d4ee061814bd416fd387"
+      },
+      "AC": {
+        "ssim": 0.9826981346392123,
+        "deltaE76": 3.5712950119494633,
+        "edgeError": 12.526651147852634,
+        "flatExcessPct": 0.0001627630658051075,
+        "rms": 6.995564754102498,
+        "retainedPct": 92.92027526931044,
+        "sha256": "f76a675611e59a0b0c13ba916227e803c0a4c42696d4c08c0929bcc0c08ee0f7"
+      },
+      "BC": {
+        "ssim": 0.9800825113548819,
+        "deltaE76": 3.4473366870010778,
+        "edgeError": 12.936617770341256,
+        "flatExcessPct": 0.0008138153290255376,
+        "rms": 6.7859678359054705,
+        "retainedPct": 90.13625367576496,
+        "sha256": "f1687fa56d9fd24791424bda74d305824a2f6444819be6ea07ae76d9aacdfc0a"
+      },
+      "ABC": {
+        "ssim": 0.9843519159658153,
+        "deltaE76": 3.4381706236125846,
+        "edgeError": 11.121837025382863,
+        "flatExcessPct": 0.0001627630658051075,
+        "rms": 6.670459914294326,
+        "retainedPct": 88.6019918614348,
+        "sha256": "98605730ce81732d9b54ac5d2df64d73492024e51a2b379723b6a4c6655b29b5"
+      },
+      "Fixed": {
+        "ssim": 0.9811969739874228,
+        "deltaE76": 3.405416323745824,
+        "edgeError": 12.794454850811677,
+        "flatExcessPct": 0.00130210452644086,
+        "rms": 6.69970221166097,
+        "retainedPct": 88.99040972565686,
+        "sha256": "caecbd32e3bd62f9a93677035f6ec1c9d57c82d100a66a09d06d2452b89a1a49"
+      }
+    },
+    "overlapCheck": {
+      "name": "crop-starfield-quilt",
+      "changedInOverlap": 55950,
+      "overlapPixels": 196608,
+      "changedOutside": 0
+    }
+  },
+  {
+    "file": "tlou-double.jpg",
+    "size": "crop",
+    "x": 1280,
+    "y": 696,
+    "width": 1280,
+    "height": 768,
+    "tiles": 2,
+    "elapsed": 2.780600000023842,
+    "at": "2026-12-18T17:24:26.293Z",
+    "postMs": 608.4740999999995,
+    "alpha": 0.9326885130026217,
+    "inputSHA": "7949d942672c2dc3f758ad11f77a3edd48a0d02d5e5357eb830dfa5e9a6d95e4",
+    "metrics": {
+      "Baseline": {
+        "ssim": 0.9432062410410591,
+        "deltaE76": 5.375253808632426,
+        "edgeError": 16.404014760365047,
+        "flatExcessPct": 0.011819956122016542,
+        "rms": 13.706574740169621,
+        "retainedPct": 100,
+        "sha256": "c92317a0aeaa50140509278c4270815260a1df660050de23acd4808356cef1a6"
+      },
+      "A": {
+        "ssim": 0.9552484375553462,
+        "deltaE76": 5.14423129887388,
+        "edgeError": 13.338120952598606,
+        "flatExcessPct": 0.003315353546419274,
+        "rms": 13.10183117001572,
+        "retainedPct": 95.58793074405679,
+        "sha256": "96ffeed2943e6fc1aeae9d63150120fc5f9e24c8acd544ca57727aac110148b6"
+      },
+      "B": {
+        "ssim": 0.9468840099095873,
+        "deltaE76": 5.222481447990656,
+        "edgeError": 14.055054246467348,
+        "flatExcessPct": 0.008937039994695434,
+        "rms": 13.264574268646124,
+        "retainedPct": 96.77526676137303,
+        "sha256": "7bcb7a4cc5ffadce2537f1d909958e53eaa974fd54d0c359a14827b92e7b0f32"
+      },
+      "AB": {
+        "ssim": 0.957676920217722,
+        "deltaE76": 5.064106149966403,
+        "edgeError": 11.300419396237876,
+        "flatExcessPct": 0.0007207290318302769,
+        "rms": 12.863873085256273,
+        "retainedPct": 93.85184357953665,
+        "sha256": "35c15741d5ef23f473bbee7b2b6c314f1568fc3e744af019269c7fe755c41e0e"
+      },
+      "C": {
+        "ssim": 0.944819107974471,
+        "deltaE76": 5.229589077030073,
+        "edgeError": 15.967785336325205,
+        "flatExcessPct": 0.011675810315650487,
+        "rms": 13.549114150478447,
+        "retainedPct": 98.85120394645567,
+        "sha256": "b88694884c929e3d894fdae0319845424c6a4a5729945699d79a522131d493e9"
+      },
+      "AC": {
+        "ssim": 0.956219400019038,
+        "deltaE76": 5.078897433806294,
+        "edgeError": 12.89776841158604,
+        "flatExcessPct": 0.003315353546419274,
+        "rms": 13.019091875732796,
+        "retainedPct": 94.98428398437116,
+        "sha256": "d81e668beb283795463b404f72ecbd3475158977c3907e5d3c93e1cc5ca24b7f"
+      },
+      "BC": {
+        "ssim": 0.9484028614780305,
+        "deltaE76": 5.082157473753729,
+        "edgeError": 13.651822637652375,
+        "flatExcessPct": 0.008792894188329379,
+        "rms": 13.113697739389341,
+        "retainedPct": 95.6745064903579,
+        "sha256": "4c390f21071e4fe3c62f4a108252bab6d9257e0370a05fb56fda3d73ecce2cdd"
+      },
+      "ABC": {
+        "ssim": 0.958584782286541,
+        "deltaE76": 5.000215416259844,
+        "edgeError": 10.898286850912621,
+        "flatExcessPct": 0.0007207290318302769,
+        "rms": 12.783964812768097,
+        "retainedPct": 93.26885130026217,
+        "sha256": "15cca754429fd59457904ec1b9cd24e40fda0fbf15b1ddffa3af6a0ef3548fcf"
+      },
+      "Fixed": {
+        "ssim": 0.9497946065887849,
+        "deltaE76": 5.055594428178187,
+        "edgeError": 15.295604248349063,
+        "flatExcessPct": 0.008792894188329379,
+        "rms": 12.805446033096771,
+        "retainedPct": 93.42557331678259,
+        "sha256": "86b1c8b55734125557f281cb66a369f873cf2ba672b20de520698ad03953cf61"
+      }
+    },
+    "overlapCheck": {
+      "name": "crop-tlou-double",
+      "changedInOverlap": 112941,
+      "overlapPixels": 196608,
+      "changedOutside": 0
+    }
+  },
+  {
+    "file": "tlou-joel.jpg",
+    "size": "crop",
+    "x": 1280,
+    "y": 696,
+    "width": 1280,
+    "height": 768,
+    "tiles": 2,
+    "elapsed": 2.9278000000715254,
+    "at": "2026-12-18T17:24:32.515Z",
+    "postMs": 1070.8366999999998,
+    "alpha": 0.9341910807303693,
+    "inputSHA": "606513ff32b266d71d6fbb1ca6aed7acbc066f2a8f0a670283406b71a6042e28",
+    "metrics": {
+      "Baseline": {
+        "ssim": 0.9849313794181104,
+        "deltaE76": 1.8514410883130246,
+        "edgeError": 8.705247731337877,
+        "flatExcessPct": 0.0035558302127857845,
+        "rms": 4.889309254308475,
+        "retainedPct": 100,
+        "sha256": "45ee8853c9e2a674e37f39ff6bd27c5a6c396a6357e5ec7a41ce04b689c52c91"
+      },
+      "A": {
+        "ssim": 0.9877965396205016,
+        "deltaE76": 1.7779942886412292,
+        "edgeError": 7.041447777494309,
+        "flatExcessPct": 0.00036784450477094323,
+        "rms": 4.628465754943333,
+        "retainedPct": 94.66502350745587,
+        "sha256": "7ad43b2c80fff864c00fe14c4f6773e7bb9782e6c61b36a2fc8e6cccbc3f4b22"
+      },
+      "B": {
+        "ssim": 0.9854088880601849,
+        "deltaE76": 1.8327517838250358,
+        "edgeError": 8.171145722933838,
+        "flatExcessPct": 0.0025749115333966025,
+        "rms": 4.779683484638356,
+        "retainedPct": 97.75784750016545,
+        "sha256": "1588984803d6f08a0d14b47fdc56828e3b5e250413b82b44ca5b2028eebec04f"
+      },
+      "AB": {
+        "ssim": 0.9880847152437873,
+        "deltaE76": 1.769076942376229,
+        "edgeError": 6.59176769844897,
+        "flatExcessPct": 0.0002452296698472955,
+        "rms": 4.571630307696303,
+        "retainedPct": 93.5025802196449,
+        "sha256": "07d4cdfcbc72aa1dee4fb090849822afbdcf93aca6e14855379465ed65a338b1"
+      },
+      "C": {
+        "ssim": 0.9850213113208274,
+        "deltaE76": 1.8403451479700634,
+        "edgeError": 8.666303499240813,
+        "flatExcessPct": 0.0035558302127857845,
+        "rms": 4.877398109190821,
+        "retainedPct": 99.75638388782305,
+        "sha256": "63b8dc774b56e23eb0d588b8e69dbf2d90f803bdd55127bacc7ef42b9f4cb427"
+      },
+      "AC": {
+        "ssim": 0.9878184344312936,
+        "deltaE76": 1.7752055708091847,
+        "edgeError": 7.011051317439593,
+        "flatExcessPct": 0.00036784450477094323,
+        "rms": 4.624276136050223,
+        "retainedPct": 94.57933412527129,
+        "sha256": "461ca0d1fe050caf661b31cdbc6909902408846b5a988b84945f9299da691212"
+      },
+      "BC": {
+        "ssim": 0.9854896684565707,
+        "deltaE76": 1.8228052951044298,
+        "edgeError": 8.141711824640659,
+        "flatExcessPct": 0.0025749115333966025,
+        "rms": 4.769406798642521,
+        "retainedPct": 97.54766063201473,
+        "sha256": "67ce76e99fb28949db77a41c121f122536700bcf4e676c963a02c208745de640"
+      },
+      "ABC": {
+        "ssim": 0.988105775546881,
+        "deltaE76": 1.7663213182256605,
+        "edgeError": 6.564030400849308,
+        "flatExcessPct": 0.0002452296698472955,
+        "rms": 4.56754909630743,
+        "retainedPct": 93.41910807303692,
+        "sha256": "182540a874e3e90888cb4b7f2248f60fcc0cc54da8bb14d2fd5a8b7d49716d4a"
+      },
+      "Fixed": {
+        "ssim": 0.9860544766580658,
+        "deltaE76": 1.7806856705293812,
+        "edgeError": 8.145714954658699,
+        "flatExcessPct": 0.0023296818635493073,
+        "rms": 4.595882404672955,
+        "retainedPct": 93.99860318966425,
+        "sha256": "a254646b98f0633c46a3fb3893619b7fc3db0e484c8780460f075a34f2838d99"
+      }
+    },
+    "overlapCheck": {
+      "name": "crop-tlou-joel",
+      "changedInOverlap": 9131,
+      "overlapPixels": 196608,
+      "changedOutside": 0
+    }
+  },
+  {
+    "file": "witcher-market-square.jpg",
+    "size": "crop",
+    "x": 1280,
+    "y": 696,
+    "width": 1280,
+    "height": 768,
+    "tiles": 2,
+    "elapsed": 2.881899999976158,
+    "at": "2026-12-18T17:24:38.853Z",
+    "postMs": 1145.5233000000007,
+    "alpha": 0.8421521287671,
+    "inputSHA": "a3d6fd9bd75afd7b2464a56c870df7559ed1a01624be2522b107c0deb213c3c3",
+    "metrics": {
+      "Baseline": {
+        "ssim": 0.9554823373983955,
+        "deltaE76": 5.640109256741562,
+        "edgeError": 11.128243371488646,
+        "flatExcessPct": 0.18654267611179834,
+        "rms": 10.808755768045422,
+        "retainedPct": 100,
+        "sha256": "533070466f0f6df1923108fd52602438f5eaf92a8dc10910fddd6b83b3e50feb"
+      },
+      "A": {
+        "ssim": 0.9667790982675023,
+        "deltaE76": 5.304414546172422,
+        "edgeError": 9.828040723669393,
+        "flatExcessPct": 0.03977455780635359,
+        "rms": 10.064839198485133,
+        "retainedPct": 93.11746342016927,
+        "sha256": "2c3b1a4b1357922b07a6bee9cea5ba71b44c6e833d4d0d82a5faa71f91d55170"
+      },
+      "B": {
+        "ssim": 0.9618022767098477,
+        "deltaE76": 5.052909570466969,
+        "edgeError": 9.598055306787584,
+        "flatExcessPct": 0.11773269110680662,
+        "rms": 9.59030370233819,
+        "retainedPct": 88.72717552459261,
+        "sha256": "21b04aa24ce2dd5a3da601dc781150f780d0e8f8043d33a0fc2e13de9c58a896"
+      },
+      "AB": {
+        "ssim": 0.9717815199713741,
+        "deltaE76": 4.997083296643839,
+        "edgeError": 8.327314976414536,
+        "flatExcessPct": 0.016705314278668507,
+        "rms": 9.38439532109207,
+        "retainedPct": 86.82216087105718,
+        "sha256": "6d65d37674ed2f8429b3dd24fd66844243637301913fa60311cdd3242794c678"
+      },
+      "C": {
+        "ssim": 0.9592696477551667,
+        "deltaE76": 5.405868366644896,
+        "edgeError": 10.168595829787392,
+        "flatExcessPct": 0.15989372238154143,
+        "rms": 10.296483198502921,
+        "retainedPct": 95.26057780806775,
+        "sha256": "7538026745fac61996eb5d2fcc3d263369e48fb7d19f35ceda84d1284fe1c234"
+      },
+      "AC": {
+        "ssim": 0.9699003629713165,
+        "deltaE76": 5.151291276726431,
+        "edgeError": 8.845760671902562,
+        "flatExcessPct": 0.03539935644765469,
+        "rms": 9.713106122244943,
+        "retainedPct": 89.86331387892382,
+        "sha256": "704c61f8905b006754ed0278398d7b42c5ccd91bae2afe095f4a7cf888836950"
+      },
+      "BC": {
+        "ssim": 0.96488394030553,
+        "deltaE76": 4.849071594214456,
+        "edgeError": 8.823382774005095,
+        "flatExcessPct": 0.10778905165521822,
+        "rms": 9.16195178297904,
+        "retainedPct": 84.7641669364486,
+        "sha256": "2fc884c036afcc0d169414f6c8d9c9526e7bd3f9b2c99c8aa4fae5487bd7ba6a"
+      },
+      "ABC": {
+        "ssim": 0.9741983778088898,
+        "deltaE76": 4.864462565220362,
+        "edgeError": 7.549119611606345,
+        "flatExcessPct": 0.015909823122541435,
+        "rms": 9.102616679383125,
+        "retainedPct": 84.21521287671,
+        "sha256": "940a2c1f1e4befa275614118ee4a9955362e68b934113d64b3fd62b45be1239b"
+      },
+      "Fixed": {
+        "ssim": 0.9663058752691721,
+        "deltaE76": 4.761008155112823,
+        "edgeError": 9.382514748793222,
+        "flatExcessPct": 0.07358293194175414,
+        "rms": 9.106295469285886,
+        "retainedPct": 84.24924815312578,
+        "sha256": "3eae06f9a7f55bc4bd7011348537ff9e788456288957fa64b7d11af5e602f449"
+      }
+    },
+    "overlapCheck": {
+      "name": "crop-witcher-market-square",
+      "changedInOverlap": 130056,
+      "overlapPixels": 196608,
+      "changedOutside": 0
+    }
+  },
+  {
+    "file": "witcher-mountain-road.jpg",
+    "size": "crop",
+    "x": 1280,
+    "y": 696,
+    "width": 1280,
+    "height": 768,
+    "tiles": 2,
+    "elapsed": 2.833,
+    "at": "2026-12-18T17:24:45.110Z",
+    "postMs": 1408.217500000006,
+    "alpha": 0.8185096186170018,
+    "inputSHA": "dcdf1749812412bedac5d7cb5801628af4d5286ccb5e6dcca5a0eb81944ac214",
+    "metrics": {
+      "Baseline": {
+        "ssim": 0.9645139911474447,
+        "deltaE76": 5.731975844206229,
+        "edgeError": 14.169831423805872,
+        "flatExcessPct": 0.035655757376284805,
+        "rms": 14.917047318870887,
+        "retainedPct": 100,
+        "sha256": "fd9d11aa58736ffdfe16c97f61610679ca4459de73fcac436008aed48e84c659"
+      },
+      "A": {
+        "ssim": 0.9707218977075088,
+        "deltaE76": 5.417229683320102,
+        "edgeError": 12.728073982255683,
+        "flatExcessPct": 0.012342377553329356,
+        "rms": 14.042395906161216,
+        "retainedPct": 94.1365647368887,
+        "sha256": "db1f2f6420189f74d74a5af37272c5e242d2671972bfdb377da9f27b6b905d6a"
+      },
+      "B": {
+        "ssim": 0.9753336879380949,
+        "deltaE76": 4.6504192869067635,
+        "edgeError": 11.011915712740434,
+        "flatExcessPct": 0.013370909016106802,
+        "rms": 11.470396792484554,
+        "retainedPct": 76.89455256989007,
+        "sha256": "5002dcbde624e841b32a52be8c9ebdc0b381a458cc524e2a8e1d02bf06ee33c4"
+      },
+      "AB": {
+        "ssim": 0.9794372041309845,
+        "deltaE76": 4.920513208173049,
+        "edgeError": 9.571555080954894,
+        "flatExcessPct": 0.004456969672035601,
+        "rms": 12.349300901160188,
+        "retainedPct": 82.78649679911949,
+        "sha256": "8d8215ea024c99568be27acc4c890a728c4742f5811cafb39d72a31d9b20770b"
+      },
+      "C": {
+        "ssim": 0.9656366262874155,
+        "deltaE76": 5.627665180407539,
+        "edgeError": 13.763867489099272,
+        "flatExcessPct": 0.03462722591350736,
+        "rms": 14.555167753248167,
+        "retainedPct": 97.57405364555677,
+        "sha256": "285a83d1df8ac405bb833347ef514f1c0391f4f85808db098033ce9baeca1c2e"
+      },
+      "AC": {
+        "ssim": 0.9715715965742503,
+        "deltaE76": 5.366930663681076,
+        "edgeError": 12.355278816533742,
+        "flatExcessPct": 0.010971002269626095,
+        "rms": 13.848752246139599,
+        "retainedPct": 92.83842807564311,
+        "sha256": "e0ee8e52f850e40b186d2f8790f71fffee69ac73b4a4c8eabd69922e46d41a62"
+      },
+      "BC": {
+        "ssim": 0.9759889438041177,
+        "deltaE76": 4.580381004524108,
+        "edgeError": 10.72445945189395,
+        "flatExcessPct": 0.012685221374255172,
+        "rms": 11.257412530725512,
+        "retainedPct": 75.46676155196118,
+        "sha256": "166d1d08c5a1c39f137bc94f9d758fbbe720592fbdb5ad3e885e37003ab2acd9"
+      },
+      "ABC": {
+        "ssim": 0.97994443131901,
+        "deltaE76": 4.880288043271899,
+        "edgeError": 9.309292941612915,
+        "flatExcessPct": 0.004114125851109786,
+        "rms": 12.209746711860781,
+        "retainedPct": 81.85096186170017,
+        "sha256": "76f9dd30dbb840be9dbf9dc5ca7588b6d35366733344147fe470eac05a8998ff"
+      },
+      "Fixed": {
+        "ssim": 0.9746610778867637,
+        "deltaE76": 4.703170879709327,
+        "edgeError": 11.603396835125375,
+        "flatExcessPct": 0.01508512812073588,
+        "rms": 12.203588695131058,
+        "retainedPct": 81.80968012143292,
+        "sha256": "cb80f59e3b85246a8c5402d09ceca559f7579957ca54632f71d9efbb9c5f9dd0"
+      }
+    },
+    "overlapCheck": {
+      "name": "crop-witcher-mountain-road",
+      "changedInOverlap": 67867,
+      "overlapPixels": 196608,
+      "changedOutside": 0
+    }
+  }
+]

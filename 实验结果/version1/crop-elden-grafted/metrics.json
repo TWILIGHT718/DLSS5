@@ -1,0 +1,103 @@
+{
+  "file": "elden-grafted.jpg",
+  "size": "crop",
+  "x": 1280,
+  "y": 696,
+  "width": 1280,
+  "height": 768,
+  "tiles": 2,
+  "elapsed": 2.838899999976158,
+  "at": "2026-12-18T17:23:16.340Z",
+  "postMs": 867.3065000000006,
+  "alpha": 0.8775523158850166,
+  "inputSHA": "2ffb46b9ae9ffa38b7c1feed3f95c0abca5fb892f885db7c35c2ddd7a440e47f",
+  "metrics": {
+    "Baseline": {
+      "ssim": 0.9741770092691919,
+      "deltaE76": 3.134922394401619,
+      "edgeError": 8.321929155680715,
+      "flatExcessPct": 0.0019379093833572342,
+      "rms": 8.353978049161773,
+      "retainedPct": 100,
+      "sha256": "6c25108de222bdb2f1eab2291ea832f202fcbe7d5a73078106e8fb9adb3f2d5c"
+    },
+    "A": {
+      "ssim": 0.9781907900511836,
+      "deltaE76": 2.9513920361115824,
+      "edgeError": 7.4127367614500175,
+      "flatExcessPct": 0.00048447734583930856,
+      "rms": 7.764735847123689,
+      "retainedPct": 92.94656750867082,
+      "sha256": "fc8662bd9646b992accf29e67431d4f34e2913ed8102f07e0dc0dab7ad0cf0d9"
+    },
+    "B": {
+      "ssim": 0.9762320242658402,
+      "deltaE76": 3.019403327331643,
+      "edgeError": 7.794907257119067,
+      "flatExcessPct": 0.0014534320375179256,
+      "rms": 7.88839279310367,
+      "retainedPct": 94.42678382300971,
+      "sha256": "df542d7e7bcf7359ce00b2ef6c9c7ce28e30db4c1c56613eddfeae9e0df98de6"
+    },
+    "AB": {
+      "ssim": 0.9795135494047728,
+      "deltaE76": 2.889866292101653,
+      "edgeError": 6.9173092542183605,
+      "flatExcessPct": 0.00048447734583930856,
+      "rms": 7.514994843752563,
+      "retainedPct": 89.95708151886522,
+      "sha256": "f3c2ae20510004e435bcfc6380bc7f31fb05885a24a299d0a23f0620b0fb9e68"
+    },
+    "C": {
+      "ssim": 0.9753753026649309,
+      "deltaE76": 3.0204625270461105,
+      "edgeError": 7.82796660465749,
+      "flatExcessPct": 0.0019379093833572342,
+      "rms": 8.011026455306556,
+      "retainedPct": 95.89475107742679,
+      "sha256": "ace506f97f2f7fbce085ff719a350015a24c97da83f00afae60b7c905e944d6f"
+    },
+    "AC": {
+      "ssim": 0.9789437076566678,
+      "deltaE76": 2.8917734456047297,
+      "edgeError": 6.919131546791458,
+      "flatExcessPct": 0.00048447734583930856,
+      "rms": 7.574705096198752,
+      "retainedPct": 90.67183384517976,
+      "sha256": "97aa796f26302e0060c0d7a0cf1978380881f9dca680f46a40526fc526df6b4c"
+    },
+    "BC": {
+      "ssim": 0.9773182769310359,
+      "deltaE76": 2.909123835047225,
+      "edgeError": 7.330089634157761,
+      "flatExcessPct": 0.0014534320375179256,
+      "rms": 7.5514272119795685,
+      "retainedPct": 90.39318953845311,
+      "sha256": "b2101b56db1847e71a281e62117aa4856b8178fd10f183819918696527b690ee"
+    },
+    "ABC": {
+      "ssim": 0.9802066097325234,
+      "deltaE76": 2.832312729183912,
+      "edgeError": 6.4485210831214905,
+      "flatExcessPct": 0.00048447734583930856,
+      "rms": 7.331052783894506,
+      "retainedPct": 87.75523158850166,
+      "sha256": "65dd43f91f7b6c66fe00c8a9b518fa7b5bd9f64c046999baaa1f306eeafeb9a3"
+    },
+    "Fixed": {
+      "ssim": 0.979312383284019,
+      "deltaE76": 2.800091291058271,
+      "edgeError": 7.330198909434102,
+      "flatExcessPct": 0.0009689546916786171,
+      "rms": 7.364783293416336,
+      "retainedPct": 88.15899742704386,
+      "sha256": "1493b3d82b4257647dde5611bb39fe2ccc19e90f0c0a55dde611ef07d0475754"
+    }
+  },
+  "overlapCheck": {
+    "name": "crop-elden-grafted",
+    "changedInOverlap": 80371,
+    "overlapPixels": 196608,
+    "changedOutside": 0
+  }
+}
